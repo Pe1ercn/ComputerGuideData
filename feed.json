@@ -1,6 +1,7 @@
 {
  "updated_at": "2026-12-05 00:05:00",
  "schema": 1,
+ "catalog_version": 1,
  "prices": [
   {
    "product_id": "cpu-r5-7500f",
@@ -3241,6 +3242,5584 @@
    "url": "",
    "source": "feed",
    "is_reference": 1
+  }
+ ],
+ "parts": [
+  {
+   "id": "case-sama-m2",
+   "category": "case",
+   "brand": "SAMA",
+   "model": "平头哥 M2",
+   "name": "先马 平头哥 M2",
+   "price_ref": 179,
+   "socket": null,
+   "chipset": null,
+   "form_factor": "mATX,ITX",
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": 330,
+   "max_cooler_height": 160,
+   "psu_form_factor": "ATX",
+   "fan_size": "120mm ×4 / 240 水冷",
+   "color": null,
+   "jd_sku": null,
+   "desc": "mATX,ITX 机箱，支持 330mm 显卡与 160mm 风冷。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "支持主板",
+     "mATX,ITX"
+    ],
+    [
+     "最大显卡长度",
+     "330 mm"
+    ],
+    [
+     "最大散热器高度",
+     "160 mm"
+    ],
+    [
+     "电源规格",
+     "ATX"
+    ],
+    [
+     "风扇位",
+     "120mm ×4 / 240 水冷"
+    ],
+    [
+     "材质",
+     "SPCC 钢板 + 侧透玻璃"
+    ],
+    [
+     "尺寸",
+     "见详情"
+    ],
+    [
+     "质保",
+     "1 年"
+    ],
+    [
+     "尺寸",
+     "380×210×420 mm"
+    ]
+   ]
+  },
+  {
+   "id": "case-dc-ch370",
+   "category": "case",
+   "brand": "DeepCool",
+   "model": "CH370",
+   "name": "九州风神 魔方 CH370",
+   "price_ref": 299,
+   "socket": null,
+   "chipset": null,
+   "form_factor": "mATX,ITX",
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": 320,
+   "max_cooler_height": 165,
+   "psu_form_factor": "ATX",
+   "fan_size": "120mm ×4",
+   "color": null,
+   "jd_sku": null,
+   "desc": "mATX,ITX 机箱，支持 320mm 显卡与 165mm 风冷。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "支持主板",
+     "mATX,ITX"
+    ],
+    [
+     "最大显卡长度",
+     "320 mm"
+    ],
+    [
+     "最大散热器高度",
+     "165 mm"
+    ],
+    [
+     "电源规格",
+     "ATX"
+    ],
+    [
+     "风扇位",
+     "120mm ×4"
+    ],
+    [
+     "材质",
+     "SPCC 钢板 + 侧透玻璃"
+    ],
+    [
+     "尺寸",
+     "见详情"
+    ],
+    [
+     "质保",
+     "1 年"
+    ],
+    [
+     "尺寸",
+     "410×220×430 mm"
+    ]
+   ]
+  },
+  {
+   "id": "case-cm-q300l",
+   "category": "case",
+   "brand": "Cooler Master",
+   "model": "Q300L V2",
+   "name": "酷冷至尊 Q300L",
+   "price_ref": 299,
+   "socket": null,
+   "chipset": null,
+   "form_factor": "mATX,ITX",
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": 360,
+   "max_cooler_height": 160,
+   "psu_form_factor": "ATX",
+   "fan_size": "120mm ×4",
+   "color": null,
+   "jd_sku": null,
+   "desc": "mATX,ITX 机箱，支持 360mm 显卡与 160mm 风冷。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "支持主板",
+     "mATX,ITX"
+    ],
+    [
+     "最大显卡长度",
+     "360 mm"
+    ],
+    [
+     "最大散热器高度",
+     "160 mm"
+    ],
+    [
+     "电源规格",
+     "ATX"
+    ],
+    [
+     "风扇位",
+     "120mm ×4"
+    ],
+    [
+     "材质",
+     "SPCC 钢板 + 侧透玻璃"
+    ],
+    [
+     "尺寸",
+     "见详情"
+    ],
+    [
+     "质保",
+     "1 年"
+    ],
+    [
+     "尺寸",
+     "390×230×400 mm"
+    ]
+   ]
+  },
+  {
+   "id": "case-lianli-216",
+   "category": "case",
+   "brand": "LIAN LI",
+   "model": "LANCOOL 216",
+   "name": "联力 216",
+   "price_ref": 499,
+   "socket": null,
+   "chipset": null,
+   "form_factor": "ATX,mATX,ITX",
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": 392,
+   "max_cooler_height": 180,
+   "psu_form_factor": "ATX",
+   "fan_size": "160mm ×2 + 120mm ×3",
+   "color": null,
+   "jd_sku": null,
+   "desc": "ATX,mATX,ITX 机箱，支持 392mm 显卡与 180mm 风冷。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "支持主板",
+     "ATX,mATX,ITX"
+    ],
+    [
+     "最大显卡长度",
+     "392 mm"
+    ],
+    [
+     "最大散热器高度",
+     "180 mm"
+    ],
+    [
+     "电源规格",
+     "ATX"
+    ],
+    [
+     "风扇位",
+     "160mm ×2 + 120mm ×3"
+    ],
+    [
+     "材质",
+     "SPCC 钢板 + 侧透玻璃"
+    ],
+    [
+     "尺寸",
+     "见详情"
+    ],
+    [
+     "质保",
+     "1 年"
+    ],
+    [
+     "尺寸",
+     "465×235×480 mm"
+    ]
+   ]
+  },
+  {
+   "id": "case-itx-a4",
+   "category": "case",
+   "brand": "SNAKE",
+   "model": "S400",
+   "name": "闪鳞 S400 ITX",
+   "price_ref": 499,
+   "socket": null,
+   "chipset": null,
+   "form_factor": "ITX",
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": 330,
+   "max_cooler_height": 67,
+   "psu_form_factor": "SFX",
+   "fan_size": "120mm ×2",
+   "color": null,
+   "jd_sku": null,
+   "desc": "ITX 机箱，支持 330mm 显卡与 67mm 风冷。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "支持主板",
+     "ITX"
+    ],
+    [
+     "最大显卡长度",
+     "330 mm"
+    ],
+    [
+     "最大散热器高度",
+     "67 mm"
+    ],
+    [
+     "电源规格",
+     "SFX"
+    ],
+    [
+     "风扇位",
+     "120mm ×2"
+    ],
+    [
+     "材质",
+     "SPCC 钢板 + 侧透玻璃"
+    ],
+    [
+     "尺寸",
+     "见详情"
+    ],
+    [
+     "质保",
+     "1 年"
+    ],
+    [
+     "尺寸",
+     "340×160×260 mm"
+    ]
+   ]
+  },
+  {
+   "id": "case-nzxt-h5",
+   "category": "case",
+   "brand": "NZXT",
+   "model": "H5 Flow",
+   "name": "NZXT H5 Flow",
+   "price_ref": 599,
+   "socket": null,
+   "chipset": null,
+   "form_factor": "ATX,mATX,ITX",
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": 365,
+   "max_cooler_height": 165,
+   "psu_form_factor": "ATX",
+   "fan_size": "120mm ×3 / 240 水冷",
+   "color": null,
+   "jd_sku": null,
+   "desc": "ATX,mATX,ITX 机箱，支持 365mm 显卡与 165mm 风冷。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "支持主板",
+     "ATX,mATX,ITX"
+    ],
+    [
+     "最大显卡长度",
+     "365 mm"
+    ],
+    [
+     "最大散热器高度",
+     "165 mm"
+    ],
+    [
+     "电源规格",
+     "ATX"
+    ],
+    [
+     "风扇位",
+     "120mm ×3 / 240 水冷"
+    ],
+    [
+     "材质",
+     "SPCC 钢板 + 侧透玻璃"
+    ],
+    [
+     "尺寸",
+     "见详情"
+    ],
+    [
+     "质保",
+     "1 年"
+    ],
+    [
+     "尺寸",
+     "446×227×464 mm"
+    ]
+   ]
+  },
+  {
+   "id": "case-fractal-north",
+   "category": "case",
+   "brand": "Fractal Design",
+   "model": "North",
+   "name": "分形工艺 North",
+   "price_ref": 1099,
+   "socket": null,
+   "chipset": null,
+   "form_factor": "ATX,mATX,ITX",
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": 355,
+   "max_cooler_height": 170,
+   "psu_form_factor": "ATX",
+   "fan_size": "140mm ×3 / 360 水冷",
+   "color": null,
+   "jd_sku": null,
+   "desc": "ATX,mATX,ITX 机箱，支持 355mm 显卡与 170mm 风冷。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "支持主板",
+     "ATX,mATX,ITX"
+    ],
+    [
+     "最大显卡长度",
+     "355 mm"
+    ],
+    [
+     "最大散热器高度",
+     "170 mm"
+    ],
+    [
+     "电源规格",
+     "ATX"
+    ],
+    [
+     "风扇位",
+     "140mm ×3 / 360 水冷"
+    ],
+    [
+     "材质",
+     "SPCC 钢板 + 侧透玻璃"
+    ],
+    [
+     "尺寸",
+     "见详情"
+    ],
+    [
+     "质保",
+     "1 年"
+    ],
+    [
+     "尺寸",
+     "447×215×469 mm"
+    ]
+   ]
+  },
+  {
+   "id": "cool-pa120",
+   "category": "cooler",
+   "brand": "Thermalright",
+   "model": "Peerless Assassin 120 SE",
+   "name": "利民 PA120 SE",
+   "price_ref": 159,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": 245,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": 155,
+   "radiator_mm": 0,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": "AM4,AM5,LGA1700,LGA1851",
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "双塔风冷，解热 245W，支持 AM4,AM5,LGA1700,LGA1851。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "类型",
+     "双塔风冷"
+    ],
+    [
+     "高度",
+     "155 mm"
+    ],
+    [
+     "解热能力",
+     "245 W"
+    ],
+    [
+     "支持插槽",
+     "AM4,AM5,LGA1700,LGA1851"
+    ],
+    [
+     "风扇",
+     "120mm PWM ×2"
+    ],
+    [
+     "噪音",
+     "< 28 dB(A)"
+    ],
+    [
+     "灯效",
+     "无 / ARGB 可选"
+    ],
+    [
+     "质保",
+     "6 年"
+    ]
+   ]
+  },
+  {
+   "id": "cool-ak620",
+   "category": "cooler",
+   "brand": "DeepCool",
+   "model": "AK620",
+   "name": "九州风神 AK620",
+   "price_ref": 299,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": 260,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": 160,
+   "radiator_mm": 0,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": "AM4,AM5,LGA1700,LGA1851",
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "双塔风冷，解热 260W，支持 AM4,AM5,LGA1700,LGA1851。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "类型",
+     "双塔风冷"
+    ],
+    [
+     "高度",
+     "160 mm"
+    ],
+    [
+     "解热能力",
+     "260 W"
+    ],
+    [
+     "支持插槽",
+     "AM4,AM5,LGA1700,LGA1851"
+    ],
+    [
+     "风扇",
+     "120mm PWM ×2"
+    ],
+    [
+     "噪音",
+     "< 28 dB(A)"
+    ],
+    [
+     "灯效",
+     "无 / ARGB 可选"
+    ],
+    [
+     "质保",
+     "6 年"
+    ]
+   ]
+  },
+  {
+   "id": "cool-id240",
+   "category": "cooler",
+   "brand": "ID-COOLING",
+   "model": "FROSTFLOW 240",
+   "name": "ID-COOLING 240 水冷",
+   "price_ref": 299,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": 250,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": 0,
+   "radiator_mm": 240,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": "AM4,AM5,LGA1700",
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "240 一体水冷，解热 250W，支持 AM4,AM5,LGA1700。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "类型",
+     "240 一体水冷"
+    ],
+    [
+     "高度",
+     "冷排 240 mm"
+    ],
+    [
+     "解热能力",
+     "250 W"
+    ],
+    [
+     "支持插槽",
+     "AM4,AM5,LGA1700"
+    ],
+    [
+     "风扇",
+     "120mm PWM ×2"
+    ],
+    [
+     "噪音",
+     "< 28 dB(A)"
+    ],
+    [
+     "灯效",
+     "无 / ARGB 可选"
+    ],
+    [
+     "质保",
+     "6 年"
+    ]
+   ]
+  },
+  {
+   "id": "cool-fc140",
+   "category": "cooler",
+   "brand": "Thermalright",
+   "model": "Frost Commander 140",
+   "name": "利民 FC140",
+   "price_ref": 399,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": 275,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": 160,
+   "radiator_mm": 0,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": "AM4,AM5,LGA1700,LGA1851",
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "双塔风冷，解热 275W，支持 AM4,AM5,LGA1700,LGA1851。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "类型",
+     "双塔风冷"
+    ],
+    [
+     "高度",
+     "160 mm"
+    ],
+    [
+     "解热能力",
+     "275 W"
+    ],
+    [
+     "支持插槽",
+     "AM4,AM5,LGA1700,LGA1851"
+    ],
+    [
+     "风扇",
+     "120mm PWM ×2"
+    ],
+    [
+     "噪音",
+     "< 28 dB(A)"
+    ],
+    [
+     "灯效",
+     "无 / ARGB 可选"
+    ],
+    [
+     "质保",
+     "6 年"
+    ]
+   ]
+  },
+  {
+   "id": "cool-ls520",
+   "category": "cooler",
+   "brand": "DeepCool",
+   "model": "LS520",
+   "name": "九州风神 LS520 240",
+   "price_ref": 399,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": 280,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": 0,
+   "radiator_mm": 240,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": "AM4,AM5,LGA1700",
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "240 一体水冷，解热 280W，支持 AM4,AM5,LGA1700。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "类型",
+     "240 一体水冷"
+    ],
+    [
+     "高度",
+     "冷排 240 mm"
+    ],
+    [
+     "解热能力",
+     "280 W"
+    ],
+    [
+     "支持插槽",
+     "AM4,AM5,LGA1700"
+    ],
+    [
+     "风扇",
+     "120mm PWM ×2"
+    ],
+    [
+     "噪音",
+     "< 28 dB(A)"
+    ],
+    [
+     "灯效",
+     "无 / ARGB 可选"
+    ],
+    [
+     "质保",
+     "6 年"
+    ]
+   ]
+  },
+  {
+   "id": "cool-arctic360",
+   "category": "cooler",
+   "brand": "Arctic",
+   "model": "Liquid Freezer III 360",
+   "name": "Arctic 360 水冷",
+   "price_ref": 899,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": 350,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": 0,
+   "radiator_mm": 360,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": "AM4,AM5,LGA1700,LGA1851",
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "360 一体水冷，解热 350W，支持 AM4,AM5,LGA1700,LGA1851。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "类型",
+     "360 一体水冷"
+    ],
+    [
+     "高度",
+     "冷排 360 mm"
+    ],
+    [
+     "解热能力",
+     "350 W"
+    ],
+    [
+     "支持插槽",
+     "AM4,AM5,LGA1700,LGA1851"
+    ],
+    [
+     "风扇",
+     "120mm PWM"
+    ],
+    [
+     "噪音",
+     "< 28 dB(A)"
+    ],
+    [
+     "灯效",
+     "无 / ARGB 可选"
+    ],
+    [
+     "质保",
+     "6 年"
+    ]
+   ]
+  },
+  {
+   "id": "cpu-i5-12400f",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core i5-12400F",
+   "name": "酷睿 i5-12400F",
+   "price_ref": 749,
+   "socket": "LGA1700",
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": "DDR4/DDR5",
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": "PCIe 5.0",
+   "wattage": null,
+   "tdp": 65,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "高性价比 1080P 游戏入门，搭配 H610 / B760 都合适。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "核心 / 线程",
+     "6P / 12T"
+    ],
+    [
+     "基础 / 加速",
+     "2.5 / 4.4 GHz"
+    ],
+    [
+     "三级缓存",
+     "18 MB"
+    ],
+    [
+     "默认 TDP",
+     "65 W"
+    ],
+    [
+     "内存支持",
+     "DDR4-3200 / DDR5-4800"
+    ],
+    [
+     "PCIe",
+     "PCIe 5.0"
+    ],
+    [
+     "核显",
+     "无"
+    ],
+    [
+     "插槽",
+     "LGA1700"
+    ]
+   ]
+  },
+  {
+   "id": "cpu-r5-7500f",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 5 7500F",
+   "name": "锐龙 5 7500F",
+   "price_ref": 999,
+   "socket": "AM5",
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": "DDR5",
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": "PCIe 5.0",
+   "wattage": null,
+   "tdp": 65,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "千元级 AM5 游戏神 U，6 核 12 线程，适合 1080P / 2K 主流游戏。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "核心 / 线程",
+     "6C / 12T"
+    ],
+    [
+     "基础 / 加速",
+     "3.7 / 5.0 GHz"
+    ],
+    [
+     "三级缓存",
+     "32 MB"
+    ],
+    [
+     "默认 TDP",
+     "65 W"
+    ],
+    [
+     "内存支持",
+     "DDR5-5200（双通道）"
+    ],
+    [
+     "PCIe",
+     "PCIe 5.0 ×24"
+    ],
+    [
+     "核显",
+     "无"
+    ],
+    [
+     "插槽",
+     "AM5"
+    ]
+   ]
+  },
+  {
+   "id": "cpu-r5-7600",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 5 7600",
+   "name": "锐龙 5 7600",
+   "price_ref": 1299,
+   "socket": "AM5",
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": "DDR5",
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": "PCIe 5.0",
+   "wattage": null,
+   "tdp": 65,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "带核显的 AM5 入门六核，适合过渡装机与轻度生产力。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "核心 / 线程",
+     "6C / 12T"
+    ],
+    [
+     "基础 / 加速",
+     "3.8 / 5.1 GHz"
+    ],
+    [
+     "三级缓存",
+     "32 MB"
+    ],
+    [
+     "默认 TDP",
+     "65 W"
+    ],
+    [
+     "内存支持",
+     "DDR5-5200"
+    ],
+    [
+     "PCIe",
+     "PCIe 5.0"
+    ],
+    [
+     "核显",
+     "RDNA 2 2CU"
+    ],
+    [
+     "插槽",
+     "AM5"
+    ]
+   ]
+  },
+  {
+   "id": "cpu-i5-14600kf",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core i5-14600KF",
+   "name": "酷睿 i5-14600KF",
+   "price_ref": 1699,
+   "socket": "LGA1700",
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": "DDR4/DDR5",
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": "PCIe 5.0",
+   "wattage": null,
+   "tdp": 125,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "14 核主流甜品，游戏与多任务兼顾，建议 240 水冷或双塔风冷。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "核心 / 线程",
+     "14C / 20T"
+    ],
+    [
+     "基础 / 加速",
+     "3.5 / 5.3 GHz"
+    ],
+    [
+     "三级缓存",
+     "24 MB"
+    ],
+    [
+     "默认 TDP",
+     "125 W"
+    ],
+    [
+     "内存支持",
+     "DDR4-3200 / DDR5-5600"
+    ],
+    [
+     "PCIe",
+     "PCIe 5.0"
+    ],
+    [
+     "核显",
+     "无"
+    ],
+    [
+     "插槽",
+     "LGA1700"
+    ]
+   ]
+  },
+  {
+   "id": "cpu-r7-9700x",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 7 9700X",
+   "name": "锐龙 7 9700X",
+   "price_ref": 2199,
+   "socket": "AM5",
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": "DDR5",
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": "PCIe 5.0",
+   "wattage": null,
+   "tdp": 65,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "Zen 5 八核，能效比出色，游戏与生产力兼顾。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "核心 / 线程",
+     "8C / 16T"
+    ],
+    [
+     "基础 / 加速",
+     "3.8 / 5.5 GHz"
+    ],
+    [
+     "三级缓存",
+     "32 MB"
+    ],
+    [
+     "默认 TDP",
+     "65 W"
+    ],
+    [
+     "内存支持",
+     "DDR5-5600"
+    ],
+    [
+     "PCIe",
+     "PCIe 5.0"
+    ],
+    [
+     "核显",
+     "RDNA 3 2CU"
+    ],
+    [
+     "插槽",
+     "AM5"
+    ]
+   ]
+  },
+  {
+   "id": "cpu-i7-14700kf",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core i7-14700KF",
+   "name": "酷睿 i7-14700KF",
+   "price_ref": 2399,
+   "socket": "LGA1700",
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": "DDR4/DDR5",
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": "PCIe 5.0",
+   "wattage": null,
+   "tdp": 125,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "20 核高性能，适合游戏 + 视频剪辑；功耗较高，需 360 水冷。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "核心 / 线程",
+     "20C / 28T"
+    ],
+    [
+     "基础 / 加速",
+     "3.4 / 5.6 GHz"
+    ],
+    [
+     "三级缓存",
+     "33 MB"
+    ],
+    [
+     "默认 TDP",
+     "125 W"
+    ],
+    [
+     "内存支持",
+     "DDR4-3200 / DDR5-5600"
+    ],
+    [
+     "PCIe",
+     "PCIe 5.0"
+    ],
+    [
+     "核显",
+     "无"
+    ],
+    [
+     "插槽",
+     "LGA1700"
+    ]
+   ]
+  },
+  {
+   "id": "cpu-r7-7800x3d",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 7 7800X3D",
+   "name": "锐龙 7 7800X3D",
+   "price_ref": 2499,
+   "socket": "AM5",
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": "DDR5",
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": "PCIe 5.0",
+   "wattage": null,
+   "tdp": 120,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "游戏性能标杆，96MB 3D 缓存，2K 高帧游戏首选。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "核心 / 线程",
+     "8C / 16T"
+    ],
+    [
+     "基础 / 加速",
+     "4.2 / 5.0 GHz"
+    ],
+    [
+     "三级缓存",
+     "96 MB 3D V-Cache"
+    ],
+    [
+     "默认 TDP",
+     "120 W"
+    ],
+    [
+     "内存支持",
+     "DDR5-5200"
+    ],
+    [
+     "PCIe",
+     "PCIe 5.0"
+    ],
+    [
+     "核显",
+     "RDNA 2 2CU"
+    ],
+    [
+     "插槽",
+     "AM5"
+    ]
+   ]
+  },
+  {
+   "id": "cpu-i9-14900k",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core i9-14900K",
+   "name": "酷睿 i9-14900K",
+   "price_ref": 3599,
+   "socket": "LGA1700",
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": "DDR4/DDR5",
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": "PCIe 5.0",
+   "wattage": null,
+   "tdp": 125,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "LGA1700 末代旗舰，6GHz 加速，生产力强但发热大。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "核心 / 线程",
+     "24C / 32T"
+    ],
+    [
+     "基础 / 加速",
+     "3.2 / 6.0 GHz"
+    ],
+    [
+     "三级缓存",
+     "36 MB"
+    ],
+    [
+     "默认 TDP",
+     "125 W / 253 W 睿频"
+    ],
+    [
+     "内存支持",
+     "DDR4-3200 / DDR5-5600"
+    ],
+    [
+     "PCIe",
+     "PCIe 5.0"
+    ],
+    [
+     "核显",
+     "UHD 770"
+    ],
+    [
+     "插槽",
+     "LGA1700"
+    ]
+   ]
+  },
+  {
+   "id": "cpu-r9-7950x3d",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 9 7950X3D",
+   "name": "锐龙 9 7950X3D",
+   "price_ref": 4599,
+   "socket": "AM5",
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": "DDR5",
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": "PCIe 5.0",
+   "wattage": null,
+   "tdp": 120,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "16 核 3D 缓存旗舰，游戏 + 渲染双修。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "核心 / 线程",
+     "16C / 32T"
+    ],
+    [
+     "基础 / 加速",
+     "4.2 / 5.7 GHz"
+    ],
+    [
+     "三级缓存",
+     "128 MB"
+    ],
+    [
+     "默认 TDP",
+     "120 W"
+    ],
+    [
+     "内存支持",
+     "DDR5-5200"
+    ],
+    [
+     "PCIe",
+     "PCIe 5.0"
+    ],
+    [
+     "核显",
+     "RDNA 2 2CU"
+    ],
+    [
+     "插槽",
+     "AM5"
+    ]
+   ]
+  },
+  {
+   "id": "fan-dc-fk120",
+   "category": "fan",
+   "brand": "DeepCool",
+   "model": "FK120",
+   "name": "九州风神 FK120",
+   "price_ref": 39,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": "120",
+   "color": null,
+   "jd_sku": null,
+   "desc": "120mm 机箱风扇，1850 RPM，适合作为进风 / 排风。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "尺寸",
+     "120 mm"
+    ],
+    [
+     "转速",
+     "1850 RPM"
+    ],
+    [
+     "风量",
+     "68.9 CFM"
+    ],
+    [
+     "风压",
+     "2.7 mmH₂O"
+    ],
+    [
+     "噪音",
+     "28 dB(A)"
+    ],
+    [
+     "接口",
+     "4pin PWM"
+    ],
+    [
+     "轴承",
+     "液压轴承"
+    ],
+    [
+     "灯效",
+     "无 / ARGB 版本可选"
+    ]
+   ]
+  },
+  {
+   "id": "fan-tr-c12c",
+   "category": "fan",
+   "brand": "Thermalright",
+   "model": "TL-C12C",
+   "name": "利民 TL-C12C",
+   "price_ref": 39,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": "120",
+   "color": null,
+   "jd_sku": null,
+   "desc": "120mm 机箱风扇，1550 RPM，适合作为进风 / 排风。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "尺寸",
+     "120 mm"
+    ],
+    [
+     "转速",
+     "1550 RPM"
+    ],
+    [
+     "风量",
+     "66.17 CFM"
+    ],
+    [
+     "风压",
+     "1.53 mmH₂O"
+    ],
+    [
+     "噪音",
+     "25.6 dB(A)"
+    ],
+    [
+     "接口",
+     "4pin PWM"
+    ],
+    [
+     "轴承",
+     "液压轴承"
+    ],
+    [
+     "灯效",
+     "无 / ARGB 版本可选"
+    ]
+   ]
+  },
+  {
+   "id": "fan-arctic-p12",
+   "category": "fan",
+   "brand": "Arctic",
+   "model": "P12 PWM",
+   "name": "Arctic P12 PWM",
+   "price_ref": 49,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": "120",
+   "color": null,
+   "jd_sku": null,
+   "desc": "120mm 机箱风扇，1800 RPM，适合作为进风 / 排风。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "尺寸",
+     "120 mm"
+    ],
+    [
+     "转速",
+     "1800 RPM"
+    ],
+    [
+     "风量",
+     "56.3 CFM"
+    ],
+    [
+     "风压",
+     "2.2 mmH₂O"
+    ],
+    [
+     "噪音",
+     "22.5 dB(A)"
+    ],
+    [
+     "接口",
+     "4pin PWM"
+    ],
+    [
+     "轴承",
+     "液压轴承"
+    ],
+    [
+     "灯效",
+     "无 / ARGB 版本可选"
+    ]
+   ]
+  },
+  {
+   "id": "fan-arctic-p14",
+   "category": "fan",
+   "brand": "Arctic",
+   "model": "P14 PWM",
+   "name": "Arctic P14 PWM",
+   "price_ref": 69,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": "140",
+   "color": null,
+   "jd_sku": null,
+   "desc": "140mm 机箱风扇，1700 RPM，适合作为进风 / 排风。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "尺寸",
+     "140 mm"
+    ],
+    [
+     "转速",
+     "1700 RPM"
+    ],
+    [
+     "风量",
+     "72.8 CFM"
+    ],
+    [
+     "风压",
+     "2.4 mmH₂O"
+    ],
+    [
+     "噪音",
+     "24 dB(A)"
+    ],
+    [
+     "接口",
+     "4pin PWM"
+    ],
+    [
+     "轴承",
+     "液压轴承"
+    ],
+    [
+     "灯效",
+     "无 / ARGB 版本可选"
+    ]
+   ]
+  },
+  {
+   "id": "fan-lianli-sl120",
+   "category": "fan",
+   "brand": "LIAN LI",
+   "model": "UNI FAN SL120",
+   "name": "联力 SL120 ARGB",
+   "price_ref": 149,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": "120",
+   "color": null,
+   "jd_sku": null,
+   "desc": "120mm 机箱风扇，1900 RPM，适合作为进风 / 排风。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "尺寸",
+     "120 mm"
+    ],
+    [
+     "转速",
+     "1900 RPM"
+    ],
+    [
+     "风量",
+     "58.5 CFM"
+    ],
+    [
+     "风压",
+     "2.5 mmH₂O"
+    ],
+    [
+     "噪音",
+     "28 dB(A)"
+    ],
+    [
+     "接口",
+     "4pin PWM + ARGB"
+    ],
+    [
+     "轴承",
+     "液压轴承"
+    ],
+    [
+     "灯效",
+     "无 / ARGB 版本可选"
+    ]
+   ]
+  },
+  {
+   "id": "gpu-rx7600",
+   "category": "gpu",
+   "brand": "SAPPHIRE",
+   "model": "RX 7600 PULSE",
+   "name": "蓝宝石 RX 7600 白金",
+   "price_ref": 1799,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": 165,
+   "recommended_psu": 550,
+   "length_mm": 204,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "RX 7600 显卡，8GB GDDR6 显存，适合1080P / 2K游戏。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "GPU",
+     "RX 7600"
+    ],
+    [
+     "显存",
+     "8GB GDDR6"
+    ],
+    [
+     "长度",
+     "204 mm"
+    ],
+    [
+     "功耗",
+     "165 W"
+    ],
+    [
+     "供电",
+     "1×8pin"
+    ],
+    [
+     "推荐电源",
+     "550 W"
+    ],
+    [
+     "接口",
+     "PCIe 4.0 ×16"
+    ],
+    [
+     "输出",
+     "3×DP 1.4a + 1×HDMI 2.1"
+    ]
+   ]
+  },
+  {
+   "id": "gpu-rtx4060",
+   "category": "gpu",
+   "brand": "ASUS",
+   "model": "RTX 4060 DUAL",
+   "name": "华硕 RTX 4060 雪豹",
+   "price_ref": 2199,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": 115,
+   "recommended_psu": 550,
+   "length_mm": 227,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "RTX 4060 显卡，8GB GDDR6 显存，适合1080P / 2K游戏。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "GPU",
+     "RTX 4060"
+    ],
+    [
+     "显存",
+     "8GB GDDR6"
+    ],
+    [
+     "长度",
+     "227 mm"
+    ],
+    [
+     "功耗",
+     "115 W"
+    ],
+    [
+     "供电",
+     "1×8pin"
+    ],
+    [
+     "推荐电源",
+     "550 W"
+    ],
+    [
+     "接口",
+     "PCIe 4.0 ×16"
+    ],
+    [
+     "输出",
+     "3×DP 1.4a + 1×HDMI 2.1"
+    ]
+   ]
+  },
+  {
+   "id": "gpu-rtx4060ti",
+   "category": "gpu",
+   "brand": "MSI",
+   "model": "RTX 4060 Ti VENTUS",
+   "name": "微星 RTX 4060 Ti 万图师",
+   "price_ref": 2999,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": 160,
+   "recommended_psu": 600,
+   "length_mm": 267,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "RTX 4060 Ti 显卡，8GB GDDR6 显存，适合1080P / 2K游戏。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "GPU",
+     "RTX 4060 Ti"
+    ],
+    [
+     "显存",
+     "8GB GDDR6"
+    ],
+    [
+     "长度",
+     "267 mm"
+    ],
+    [
+     "功耗",
+     "160 W"
+    ],
+    [
+     "供电",
+     "1×8pin"
+    ],
+    [
+     "推荐电源",
+     "600 W"
+    ],
+    [
+     "接口",
+     "PCIe 4.0 ×16"
+    ],
+    [
+     "输出",
+     "3×DP 1.4a + 1×HDMI 2.1"
+    ]
+   ]
+  },
+  {
+   "id": "gpu-rx7800xt",
+   "category": "gpu",
+   "brand": "SAPPHIRE",
+   "model": "RX 7800 XT PULSE",
+   "name": "蓝宝石 RX 7800 XT 白金",
+   "price_ref": 3799,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": 263,
+   "recommended_psu": 700,
+   "length_mm": 267,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "RX 7800 XT 显卡，16GB GDDR6 显存，适合2K 高帧游戏。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "GPU",
+     "RX 7800 XT"
+    ],
+    [
+     "显存",
+     "16GB GDDR6"
+    ],
+    [
+     "长度",
+     "267 mm"
+    ],
+    [
+     "功耗",
+     "263 W"
+    ],
+    [
+     "供电",
+     "2×8pin"
+    ],
+    [
+     "推荐电源",
+     "700 W"
+    ],
+    [
+     "接口",
+     "PCIe 4.0 ×16"
+    ],
+    [
+     "输出",
+     "3×DP 1.4a + 1×HDMI 2.1"
+    ]
+   ]
+  },
+  {
+   "id": "gpu-rx7900gre",
+   "category": "gpu",
+   "brand": "POWERCOLOR",
+   "model": "RX 7900 GRE HELLHOUND",
+   "name": "撼讯 RX 7900 GRE 暗黑犬",
+   "price_ref": 4299,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": 260,
+   "recommended_psu": 750,
+   "length_mm": 280,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "RX 7900 GRE 显卡，16GB GDDR6 显存，适合1080P / 2K游戏。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "GPU",
+     "RX 7900 GRE"
+    ],
+    [
+     "显存",
+     "16GB GDDR6"
+    ],
+    [
+     "长度",
+     "280 mm"
+    ],
+    [
+     "功耗",
+     "260 W"
+    ],
+    [
+     "供电",
+     "2×8pin"
+    ],
+    [
+     "推荐电源",
+     "750 W"
+    ],
+    [
+     "接口",
+     "PCIe 4.0 ×16"
+    ],
+    [
+     "输出",
+     "3×DP 1.4a + 1×HDMI 2.1"
+    ]
+   ]
+  },
+  {
+   "id": "gpu-rtx4070s",
+   "category": "gpu",
+   "brand": "ASUS",
+   "model": "RTX 4070 SUPER DUAL",
+   "name": "华硕 RTX 4070 SUPER 雪豹",
+   "price_ref": 4599,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": 220,
+   "recommended_psu": 700,
+   "length_mm": 305,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "RTX 4070 SUPER 显卡，12GB GDDR6X 显存，适合2K 高帧游戏。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "GPU",
+     "RTX 4070 SUPER"
+    ],
+    [
+     "显存",
+     "12GB GDDR6X"
+    ],
+    [
+     "长度",
+     "305 mm"
+    ],
+    [
+     "功耗",
+     "220 W"
+    ],
+    [
+     "供电",
+     "1×16pin"
+    ],
+    [
+     "推荐电源",
+     "700 W"
+    ],
+    [
+     "接口",
+     "PCIe 4.0 ×16"
+    ],
+    [
+     "输出",
+     "3×DP 1.4a + 1×HDMI 2.1"
+    ]
+   ]
+  },
+  {
+   "id": "gpu-rtx4070tis",
+   "category": "gpu",
+   "brand": "GIGABYTE",
+   "model": "RTX 4070 Ti SUPER GAMING",
+   "name": "技嘉 RTX 4070 Ti SUPER 魔鹰",
+   "price_ref": 6299,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": 285,
+   "recommended_psu": 750,
+   "length_mm": 336,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "RTX 4070 Ti SUPER 显卡，16GB GDDR6X 显存，适合2K 高帧游戏。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "GPU",
+     "RTX 4070 Ti SUPER"
+    ],
+    [
+     "显存",
+     "16GB GDDR6X"
+    ],
+    [
+     "长度",
+     "336 mm"
+    ],
+    [
+     "功耗",
+     "285 W"
+    ],
+    [
+     "供电",
+     "1×16pin"
+    ],
+    [
+     "推荐电源",
+     "750 W"
+    ],
+    [
+     "接口",
+     "PCIe 4.0 ×16"
+    ],
+    [
+     "输出",
+     "3×DP 1.4a + 1×HDMI 2.1"
+    ]
+   ]
+  },
+  {
+   "id": "gpu-rtx4080s",
+   "category": "gpu",
+   "brand": "MSI",
+   "model": "RTX 4080 SUPER GAMING X",
+   "name": "微星 RTX 4080 SUPER 魔龙",
+   "price_ref": 8299,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": 320,
+   "recommended_psu": 850,
+   "length_mm": 340,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "RTX 4080 SUPER 显卡，16GB GDDR6X 显存，适合2K 高帧游戏。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "GPU",
+     "RTX 4080 SUPER"
+    ],
+    [
+     "显存",
+     "16GB GDDR6X"
+    ],
+    [
+     "长度",
+     "340 mm"
+    ],
+    [
+     "功耗",
+     "320 W"
+    ],
+    [
+     "供电",
+     "1×16pin"
+    ],
+    [
+     "推荐电源",
+     "850 W"
+    ],
+    [
+     "接口",
+     "PCIe 4.0 ×16"
+    ],
+    [
+     "输出",
+     "3×DP 1.4a + 1×HDMI 2.1"
+    ]
+   ]
+  },
+  {
+   "id": "gpu-rtx4090",
+   "category": "gpu",
+   "brand": "ASUS",
+   "model": "RTX 4090 TUF",
+   "name": "华硕 TUF RTX 4090",
+   "price_ref": 15999,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": 450,
+   "recommended_psu": 1000,
+   "length_mm": 358,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "RTX 4090 显卡，24GB GDDR6X 显存，适合2K 高帧游戏。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "GPU",
+     "RTX 4090"
+    ],
+    [
+     "显存",
+     "24GB GDDR6X"
+    ],
+    [
+     "长度",
+     "358 mm"
+    ],
+    [
+     "功耗",
+     "450 W"
+    ],
+    [
+     "供电",
+     "1×16pin"
+    ],
+    [
+     "推荐电源",
+     "1000 W"
+    ],
+    [
+     "接口",
+     "PCIe 4.0 ×16"
+    ],
+    [
+     "输出",
+     "3×DP 1.4a + 1×HDMI 2.1"
+    ]
+   ]
+  },
+  {
+   "id": "mb-asus-h610m",
+   "category": "mb",
+   "brand": "ASUS",
+   "model": "PRIME H610M-K D4",
+   "name": "华硕 H610M-K D4",
+   "price_ref": 499,
+   "socket": "LGA1700",
+   "chipset": "H610",
+   "form_factor": "mATX",
+   "memory_type": "DDR4",
+   "memory_slots": 2,
+   "max_memory_gb": 64,
+   "max_memory_speed": 3200,
+   "m2_slots": 1,
+   "sata_ports": 4,
+   "pcie": "PCIe 3.0",
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "超低预算 H610，适配 12400F。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "芯片组",
+     "Intel H610"
+    ],
+    [
+     "插槽",
+     "LGA1700"
+    ],
+    [
+     "版型",
+     "mATX"
+    ],
+    [
+     "内存",
+     "2×DDR4，最高 64GB"
+    ],
+    [
+     "M.2",
+     "1×M.2"
+    ],
+    [
+     "SATA",
+     "4×SATA"
+    ],
+    [
+     "网络",
+     "1G 有线"
+    ],
+    [
+     "供电",
+     "6+1 相"
+    ]
+   ]
+  },
+  {
+   "id": "mb-asrock-b760m-hdv",
+   "category": "mb",
+   "brand": "ASRock",
+   "model": "B760M-HDV/M.2",
+   "name": "华擎 B760M-HDV",
+   "price_ref": 699,
+   "socket": "LGA1700",
+   "chipset": "B760",
+   "form_factor": "mATX",
+   "memory_type": "DDR5",
+   "memory_slots": 2,
+   "max_memory_gb": 96,
+   "max_memory_speed": 7200,
+   "m2_slots": 1,
+   "sata_ports": 4,
+   "pcie": "PCIe 4.0",
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "入门 B760，接口够用，适合 12400F 办公 / 游戏。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "芯片组",
+     "Intel B760"
+    ],
+    [
+     "插槽",
+     "LGA1700"
+    ],
+    [
+     "版型",
+     "mATX"
+    ],
+    [
+     "内存",
+     "2×DDR5，最高 96GB"
+    ],
+    [
+     "M.2",
+     "1×M.2"
+    ],
+    [
+     "SATA",
+     "4×SATA"
+    ],
+    [
+     "网络",
+     "1G 有线"
+    ],
+    [
+     "供电",
+     "7+1+1 相"
+    ]
+   ]
+  },
+  {
+   "id": "mb-asus-b760m-d4",
+   "category": "mb",
+   "brand": "ASUS",
+   "model": "TUF B760M-PLUS D4",
+   "name": "华硕 TUF B760M-PLUS D4",
+   "price_ref": 899,
+   "socket": "LGA1700",
+   "chipset": "B760",
+   "form_factor": "mATX",
+   "memory_type": "DDR4",
+   "memory_slots": 4,
+   "max_memory_gb": 128,
+   "max_memory_speed": 3600,
+   "m2_slots": 2,
+   "sata_ports": 4,
+   "pcie": "PCIe 4.0",
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "DDR4 版 B760 重炮手，适合 12400F / 14600KF 性价比装机。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "芯片组",
+     "Intel B760"
+    ],
+    [
+     "插槽",
+     "LGA1700"
+    ],
+    [
+     "版型",
+     "mATX"
+    ],
+    [
+     "内存",
+     "4×DDR4，最高 128GB"
+    ],
+    [
+     "M.2",
+     "2×M.2"
+    ],
+    [
+     "SATA",
+     "4×SATA"
+    ],
+    [
+     "网络",
+     "2.5G 有线"
+    ],
+    [
+     "供电",
+     "8+1 相"
+    ]
+   ]
+  },
+  {
+   "id": "mb-gigabyte-b650m-aorus",
+   "category": "mb",
+   "brand": "GIGABYTE",
+   "model": "B650M AORUS ELITE",
+   "name": "技嘉 B650M 小雕",
+   "price_ref": 999,
+   "socket": "AM5",
+   "chipset": "B650",
+   "form_factor": "mATX",
+   "memory_type": "DDR5",
+   "memory_slots": 4,
+   "max_memory_gb": 128,
+   "max_memory_speed": 6400,
+   "m2_slots": 2,
+   "sata_ports": 4,
+   "pcie": "PCIe 4.0",
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "千元内 AM5 小雕，性价比高。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "芯片组",
+     "AMD B650"
+    ],
+    [
+     "插槽",
+     "AM5"
+    ],
+    [
+     "版型",
+     "mATX"
+    ],
+    [
+     "内存",
+     "4×DDR5，最高 128GB"
+    ],
+    [
+     "M.2",
+     "2×M.2"
+    ],
+    [
+     "SATA",
+     "4×SATA"
+    ],
+    [
+     "网络",
+     "2.5G 有线"
+    ],
+    [
+     "供电",
+     "12+2+1 相"
+    ]
+   ]
+  },
+  {
+   "id": "mb-asus-b650m-plus",
+   "category": "mb",
+   "brand": "ASUS",
+   "model": "TUF B650M-PLUS",
+   "name": "华硕 TUF B650M-PLUS 重炮手",
+   "price_ref": 1099,
+   "socket": "AM5",
+   "chipset": "B650",
+   "form_factor": "mATX",
+   "memory_type": "DDR5",
+   "memory_slots": 4,
+   "max_memory_gb": 128,
+   "max_memory_speed": 6400,
+   "m2_slots": 2,
+   "sata_ports": 4,
+   "pcie": "PCIe 4.0",
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "AM5 主流 mATX 重炮手，供电扎实，接口齐全。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "芯片组",
+     "AMD B650"
+    ],
+    [
+     "插槽",
+     "AM5"
+    ],
+    [
+     "版型",
+     "mATX"
+    ],
+    [
+     "内存",
+     "4×DDR5，最高 128GB / 6400+"
+    ],
+    [
+     "M.2",
+     "2×M.2（PCIe 5.0 ×1 + PCIe 4.0 ×1）"
+    ],
+    [
+     "SATA",
+     "4×SATA 6Gb/s"
+    ],
+    [
+     "扩展",
+     "PCIe 4.0 ×16 加固插槽"
+    ],
+    [
+     "网络",
+     "2.5G 有线"
+    ],
+    [
+     "供电",
+     "12+2 相 DrMOS"
+    ]
+   ]
+  },
+  {
+   "id": "mb-msi-b760m-d5",
+   "category": "mb",
+   "brand": "MSI",
+   "model": "MAG B760M MORTAR WIFI",
+   "name": "微星 B760M 迫击炮 DDR5",
+   "price_ref": 1099,
+   "socket": "LGA1700",
+   "chipset": "B760",
+   "form_factor": "mATX",
+   "memory_type": "DDR5",
+   "memory_slots": 4,
+   "max_memory_gb": 192,
+   "max_memory_speed": 7200,
+   "m2_slots": 2,
+   "sata_ports": 6,
+   "pcie": "PCIe 4.0",
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "DDR5 版迫击炮，LGA1700 中端主力。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "芯片组",
+     "Intel B760"
+    ],
+    [
+     "插槽",
+     "LGA1700"
+    ],
+    [
+     "版型",
+     "mATX"
+    ],
+    [
+     "内存",
+     "4×DDR5，最高 192GB"
+    ],
+    [
+     "M.2",
+     "2×M.2"
+    ],
+    [
+     "SATA",
+     "6×SATA"
+    ],
+    [
+     "网络",
+     "2.5G + Wi-Fi 6E"
+    ],
+    [
+     "供电",
+     "12+1+1 相"
+    ]
+   ]
+  },
+  {
+   "id": "mb-msi-b650m-mortar",
+   "category": "mb",
+   "brand": "MSI",
+   "model": "MAG B650M MORTAR",
+   "name": "微星 MAG B650M 迫击炮",
+   "price_ref": 1199,
+   "socket": "AM5",
+   "chipset": "B650",
+   "form_factor": "mATX",
+   "memory_type": "DDR5",
+   "memory_slots": 4,
+   "max_memory_gb": 128,
+   "max_memory_speed": 6800,
+   "m2_slots": 2,
+   "sata_ports": 6,
+   "pcie": "PCIe 4.0",
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "微星迫击炮，AM5 中端口碑款，内存超频友好。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "芯片组",
+     "AMD B650"
+    ],
+    [
+     "插槽",
+     "AM5"
+    ],
+    [
+     "版型",
+     "mATX"
+    ],
+    [
+     "内存",
+     "4×DDR5，最高 128GB / 6800+"
+    ],
+    [
+     "M.2",
+     "2×M.2（PCIe 5.0 ×1 + PCIe 4.0 ×1）"
+    ],
+    [
+     "SATA",
+     "6×SATA"
+    ],
+    [
+     "扩展",
+     "PCIe 4.0 ×16"
+    ],
+    [
+     "网络",
+     "2.5G 有线 + Wi-Fi 6E"
+    ],
+    [
+     "供电",
+     "12+2+1 相"
+    ]
+   ]
+  },
+  {
+   "id": "mb-gigabyte-b650i",
+   "category": "mb",
+   "brand": "GIGABYTE",
+   "model": "B650I AORUS ULTRA",
+   "name": "技嘉 B650I 迷你雕",
+   "price_ref": 1499,
+   "socket": "AM5",
+   "chipset": "B650",
+   "form_factor": "ITX",
+   "memory_type": "DDR5",
+   "memory_slots": 2,
+   "max_memory_gb": 64,
+   "max_memory_speed": 6400,
+   "m2_slots": 2,
+   "sata_ports": 2,
+   "pcie": "PCIe 4.0",
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "AM5 ITX 迷你雕，适合小钢炮。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "芯片组",
+     "AMD B650"
+    ],
+    [
+     "插槽",
+     "AM5"
+    ],
+    [
+     "版型",
+     "ITX"
+    ],
+    [
+     "内存",
+     "2×DDR5，最高 64GB"
+    ],
+    [
+     "M.2",
+     "2×M.2"
+    ],
+    [
+     "SATA",
+     "2×SATA"
+    ],
+    [
+     "网络",
+     "2.5G + Wi-Fi 6E"
+    ]
+   ]
+  },
+  {
+   "id": "mb-asus-b650-a",
+   "category": "mb",
+   "brand": "ASUS",
+   "model": "ROG STRIX B650-A",
+   "name": "华硕 ROG B650-A 吹雪",
+   "price_ref": 1699,
+   "socket": "AM5",
+   "chipset": "B650",
+   "form_factor": "ATX",
+   "memory_type": "DDR5",
+   "memory_slots": 4,
+   "max_memory_gb": 128,
+   "max_memory_speed": 6400,
+   "m2_slots": 3,
+   "sata_ports": 4,
+   "pcie": "PCIe 4.0",
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "白色 ATX 吹雪，适合白色海景房。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "芯片组",
+     "AMD B650"
+    ],
+    [
+     "插槽",
+     "AM5"
+    ],
+    [
+     "版型",
+     "ATX"
+    ],
+    [
+     "内存",
+     "4×DDR5，最高 128GB"
+    ],
+    [
+     "M.2",
+     "3×M.2"
+    ],
+    [
+     "SATA",
+     "4×SATA"
+    ],
+    [
+     "网络",
+     "2.5G + Wi-Fi 6E"
+    ],
+    [
+     "供电",
+     "12+2 相"
+    ]
+   ]
+  },
+  {
+   "id": "mb-asus-z790",
+   "category": "mb",
+   "brand": "ASUS",
+   "model": "TUF Z790-PLUS",
+   "name": "华硕 TUF Z790-PLUS",
+   "price_ref": 1799,
+   "socket": "LGA1700",
+   "chipset": "Z790",
+   "form_factor": "ATX",
+   "memory_type": "DDR5",
+   "memory_slots": 4,
+   "max_memory_gb": 192,
+   "max_memory_speed": 7800,
+   "m2_slots": 4,
+   "sata_ports": 4,
+   "pcie": "PCIe 5.0",
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "Z790 ATX 大板，支持 CPU 超频，适合 14700K / 14900K。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "芯片组",
+     "Intel Z790"
+    ],
+    [
+     "插槽",
+     "LGA1700"
+    ],
+    [
+     "版型",
+     "ATX"
+    ],
+    [
+     "内存",
+     "4×DDR5，最高 192GB"
+    ],
+    [
+     "M.2",
+     "4×M.2"
+    ],
+    [
+     "SATA",
+     "4×SATA"
+    ],
+    [
+     "扩展",
+     "PCIe 5.0 ×16"
+    ],
+    [
+     "网络",
+     "2.5G 有线"
+    ]
+   ]
+  },
+  {
+   "id": "psu-gw-550",
+   "category": "psu",
+   "brand": "Great Wall",
+   "model": "X6 550W",
+   "name": "长城 X6 550W 金牌",
+   "price_ref": 399,
+   "socket": null,
+   "chipset": null,
+   "form_factor": "ATX",
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": 550,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": 140,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "550W 80PLUS 金牌 全模组电源，ATX 规格。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "额定功率",
+     "550 W"
+    ],
+    [
+     "能效",
+     "80PLUS 金牌"
+    ],
+    [
+     "模组",
+     "全模组"
+    ],
+    [
+     "规格",
+     "ATX"
+    ],
+    [
+     "长度",
+     "140 mm"
+    ],
+    [
+     "接口",
+     "1×24pin / 2×CPU 8pin / 4×PCIe 8pin"
+    ],
+    [
+     "风扇",
+     "120mm FDB"
+    ],
+    [
+     "质保",
+     "10 年"
+    ]
+   ]
+  },
+  {
+   "id": "psu-sf-650",
+   "category": "psu",
+   "brand": "Super Flower",
+   "model": "LEADEX III 650W",
+   "name": "振华 LEADEX III 650W",
+   "price_ref": 499,
+   "socket": null,
+   "chipset": null,
+   "form_factor": "ATX",
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": 650,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": 140,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "650W 80PLUS 金牌 全模组电源，ATX 规格。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "额定功率",
+     "650 W"
+    ],
+    [
+     "能效",
+     "80PLUS 金牌"
+    ],
+    [
+     "模组",
+     "全模组"
+    ],
+    [
+     "规格",
+     "ATX"
+    ],
+    [
+     "长度",
+     "140 mm"
+    ],
+    [
+     "接口",
+     "1×24pin / 2×CPU 8pin / 4×PCIe 8pin"
+    ],
+    [
+     "风扇",
+     "120mm FDB"
+    ],
+    [
+     "质保",
+     "10 年"
+    ]
+   ]
+  },
+  {
+   "id": "psu-cm-650sfx",
+   "category": "psu",
+   "brand": "Cooler Master",
+   "model": "V650 SFX Gold",
+   "name": "酷冷至尊 V650 SFX",
+   "price_ref": 699,
+   "socket": null,
+   "chipset": null,
+   "form_factor": "SFX",
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": 650,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": 100,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "650W 80PLUS 金牌 全模组电源，SFX 规格。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "额定功率",
+     "650 W"
+    ],
+    [
+     "能效",
+     "80PLUS 金牌"
+    ],
+    [
+     "模组",
+     "全模组"
+    ],
+    [
+     "规格",
+     "SFX"
+    ],
+    [
+     "长度",
+     "100 mm"
+    ],
+    [
+     "接口",
+     "1×24pin / 2×CPU 8pin / 4×PCIe 8pin"
+    ],
+    [
+     "风扇",
+     "120mm FDB"
+    ],
+    [
+     "质保",
+     "10 年"
+    ]
+   ]
+  },
+  {
+   "id": "psu-seasonic-750",
+   "category": "psu",
+   "brand": "Seasonic",
+   "model": "FOCUS GX-750",
+   "name": "海韵 FOCUS GX-750",
+   "price_ref": 799,
+   "socket": null,
+   "chipset": null,
+   "form_factor": "ATX",
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": 750,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": 140,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "750W 80PLUS 金牌 全模组电源，ATX 规格。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "额定功率",
+     "750 W"
+    ],
+    [
+     "能效",
+     "80PLUS 金牌"
+    ],
+    [
+     "模组",
+     "全模组"
+    ],
+    [
+     "规格",
+     "ATX"
+    ],
+    [
+     "长度",
+     "140 mm"
+    ],
+    [
+     "接口",
+     "1×24pin / 2×CPU 8pin / 4×PCIe 8pin"
+    ],
+    [
+     "风扇",
+     "120mm FDB"
+    ],
+    [
+     "质保",
+     "10 年"
+    ]
+   ]
+  },
+  {
+   "id": "psu-gw-1000",
+   "category": "psu",
+   "brand": "Great Wall",
+   "model": "GX 1000W",
+   "name": "长城 GX 1000W 金牌",
+   "price_ref": 899,
+   "socket": null,
+   "chipset": null,
+   "form_factor": "ATX",
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": 1000,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": 150,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "1000W 80PLUS 金牌 全模组电源，ATX 规格。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "额定功率",
+     "1000 W"
+    ],
+    [
+     "能效",
+     "80PLUS 金牌"
+    ],
+    [
+     "模组",
+     "全模组"
+    ],
+    [
+     "规格",
+     "ATX"
+    ],
+    [
+     "长度",
+     "150 mm"
+    ],
+    [
+     "接口",
+     "1×24pin / 2×CPU 8pin / 4×PCIe 8pin"
+    ],
+    [
+     "风扇",
+     "120mm FDB"
+    ],
+    [
+     "质保",
+     "10 年"
+    ],
+    [
+     "ATX 3.0",
+     "原生 12V-2×6"
+    ]
+   ]
+  },
+  {
+   "id": "psu-bq-750",
+   "category": "psu",
+   "brand": "be quiet!",
+   "model": "Pure Power 12 M 750W",
+   "name": "德商必酷 750W 金牌",
+   "price_ref": 899,
+   "socket": null,
+   "chipset": null,
+   "form_factor": "ATX",
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": 750,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": 150,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "750W 80PLUS 金牌 全模组电源，ATX 规格。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "额定功率",
+     "750 W"
+    ],
+    [
+     "能效",
+     "80PLUS 金牌"
+    ],
+    [
+     "模组",
+     "全模组"
+    ],
+    [
+     "规格",
+     "ATX"
+    ],
+    [
+     "长度",
+     "150 mm"
+    ],
+    [
+     "接口",
+     "1×24pin / 2×CPU 8pin / 4×PCIe 8pin"
+    ],
+    [
+     "风扇",
+     "120mm FDB"
+    ],
+    [
+     "质保",
+     "10 年"
+    ],
+    [
+     "ATX 3.0",
+     "支持"
+    ]
+   ]
+  },
+  {
+   "id": "psu-corsair-850",
+   "category": "psu",
+   "brand": "CORSAIR",
+   "model": "RM850x",
+   "name": "海盗船 RM850x",
+   "price_ref": 999,
+   "socket": null,
+   "chipset": null,
+   "form_factor": "ATX",
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": 850,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": 160,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": null,
+   "speed_mhz": null,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "850W 80PLUS 金牌 全模组电源，ATX 规格。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "额定功率",
+     "850 W"
+    ],
+    [
+     "能效",
+     "80PLUS 金牌"
+    ],
+    [
+     "模组",
+     "全模组"
+    ],
+    [
+     "规格",
+     "ATX"
+    ],
+    [
+     "长度",
+     "160 mm"
+    ],
+    [
+     "接口",
+     "1×24pin / 2×CPU 8pin / 4×PCIe 8pin"
+    ],
+    [
+     "风扇",
+     "120mm FDB"
+    ],
+    [
+     "质保",
+     "10 年"
+    ],
+    [
+     "ATX 3.0",
+     "支持 12VHPWR"
+    ]
+   ]
+  },
+  {
+   "id": "ram-d4-16-3200",
+   "category": "ram",
+   "brand": "Kingston",
+   "model": "FURY DDR4 16G",
+   "name": "金士顿骇客 16GB DDR4 3200",
+   "price_ref": 259,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": "DDR4",
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": 34,
+   "radiator_mm": null,
+   "capacity_gb": 16,
+   "speed_mhz": 3200,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "DDR4 16GB 套条，频率 3200，适合DDR4 平台。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "类型",
+     "DDR4"
+    ],
+    [
+     "容量",
+     "16 GB（8G×2）"
+    ],
+    [
+     "频率",
+     "3200 MT/s"
+    ],
+    [
+     "时序",
+     "CL16-18-18-38"
+    ],
+    [
+     "电压",
+     "1.35 V"
+    ],
+    [
+     "高度",
+     "34 mm"
+    ],
+    [
+     "灯效",
+     "无 / 可选 ARGB"
+    ],
+    [
+     "质保",
+     "终身保固"
+    ]
+   ]
+  },
+  {
+   "id": "ram-d5-16-6000",
+   "category": "ram",
+   "brand": "金百达",
+   "model": "DDR5 6000 16G",
+   "name": "金百达 16GB DDR5 6000",
+   "price_ref": 399,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": "DDR5",
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": 34,
+   "radiator_mm": null,
+   "capacity_gb": 16,
+   "speed_mhz": 6000,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "DDR5 16GB 套条，频率 6000，适合AMD EXPO / Intel XMP。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "类型",
+     "DDR5"
+    ],
+    [
+     "容量",
+     "16 GB（8G×2）"
+    ],
+    [
+     "频率",
+     "6000 MT/s"
+    ],
+    [
+     "时序",
+     "CL36-38-38-96"
+    ],
+    [
+     "电压",
+     "1.35 V"
+    ],
+    [
+     "高度",
+     "34 mm"
+    ],
+    [
+     "灯效",
+     "无 / 可选 ARGB"
+    ],
+    [
+     "质保",
+     "终身保固"
+    ]
+   ]
+  },
+  {
+   "id": "ram-d4-32-3600",
+   "category": "ram",
+   "brand": "G.SKILL",
+   "model": "Ripjaws V 32G",
+   "name": "芝奇 Ripjaws V 32GB DDR4 3600",
+   "price_ref": 499,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": "DDR4",
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": 42,
+   "radiator_mm": null,
+   "capacity_gb": 32,
+   "speed_mhz": 3600,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "DDR4 32GB 套条，频率 3600，适合DDR4 平台。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "类型",
+     "DDR4"
+    ],
+    [
+     "容量",
+     "32 GB（16G×2）"
+    ],
+    [
+     "频率",
+     "3600 MT/s"
+    ],
+    [
+     "时序",
+     "CL18-22-22-42"
+    ],
+    [
+     "电压",
+     "1.35 V"
+    ],
+    [
+     "高度",
+     "42 mm"
+    ],
+    [
+     "灯效",
+     "无 / 可选 ARGB"
+    ],
+    [
+     "质保",
+     "终身保固"
+    ]
+   ]
+  },
+  {
+   "id": "ram-d5-32-6000",
+   "category": "ram",
+   "brand": "金百达",
+   "model": "DDR5 6000 32G",
+   "name": "金百达 32GB DDR5 6000",
+   "price_ref": 699,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": "DDR5",
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": 34,
+   "radiator_mm": null,
+   "capacity_gb": 32,
+   "speed_mhz": 6000,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "DDR5 32GB 套条，频率 6000，适合AMD EXPO / Intel XMP。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "类型",
+     "DDR5"
+    ],
+    [
+     "容量",
+     "32 GB（16G×2）"
+    ],
+    [
+     "频率",
+     "6000 MT/s"
+    ],
+    [
+     "时序",
+     "CL36-38-38-96"
+    ],
+    [
+     "电压",
+     "1.35 V"
+    ],
+    [
+     "高度",
+     "34 mm"
+    ],
+    [
+     "灯效",
+     "无 / 可选 ARGB"
+    ],
+    [
+     "质保",
+     "终身保固"
+    ]
+   ]
+  },
+  {
+   "id": "ram-d5-32-6400",
+   "category": "ram",
+   "brand": "光威",
+   "model": "神武 DDR5 6400",
+   "name": "光威神武 32GB DDR5 6400",
+   "price_ref": 799,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": "DDR5",
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": 36,
+   "radiator_mm": null,
+   "capacity_gb": 32,
+   "speed_mhz": 6400,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "DDR5 32GB 套条，频率 6400，适合AMD EXPO / Intel XMP。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "类型",
+     "DDR5"
+    ],
+    [
+     "容量",
+     "32 GB（16G×2）"
+    ],
+    [
+     "频率",
+     "6400 MT/s"
+    ],
+    [
+     "时序",
+     "CL32-39-39-102"
+    ],
+    [
+     "电压",
+     "1.35 V"
+    ],
+    [
+     "高度",
+     "36 mm"
+    ],
+    [
+     "灯效",
+     "无 / 可选 ARGB"
+    ],
+    [
+     "质保",
+     "终身保固"
+    ]
+   ]
+  },
+  {
+   "id": "ram-d5-32-7200",
+   "category": "ram",
+   "brand": "G.SKILL",
+   "model": "Trident Z5 32G",
+   "name": "芝奇 Trident Z5 32GB DDR5 7200",
+   "price_ref": 1099,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": "DDR5",
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": 44,
+   "radiator_mm": null,
+   "capacity_gb": 32,
+   "speed_mhz": 7200,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "DDR5 32GB 套条，频率 7200，适合AMD EXPO / Intel XMP。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "类型",
+     "DDR5"
+    ],
+    [
+     "容量",
+     "32 GB（16G×2）"
+    ],
+    [
+     "频率",
+     "7200 MT/s"
+    ],
+    [
+     "时序",
+     "CL34-45-45-115"
+    ],
+    [
+     "电压",
+     "1.35 V"
+    ],
+    [
+     "高度",
+     "44 mm"
+    ],
+    [
+     "灯效",
+     "无 / 可选 ARGB"
+    ],
+    [
+     "质保",
+     "终身保固"
+    ]
+   ]
+  },
+  {
+   "id": "ram-d5-64-6000",
+   "category": "ram",
+   "brand": "CORSAIR",
+   "model": "VENGEANCE 64G",
+   "name": "海盗船复仇者 64GB DDR5 6000",
+   "price_ref": 1499,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": "DDR5",
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": 35,
+   "radiator_mm": null,
+   "capacity_gb": 64,
+   "speed_mhz": 6000,
+   "interface": null,
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "DDR5 64GB 套条，频率 6000，适合AMD EXPO / Intel XMP。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "类型",
+     "DDR5"
+    ],
+    [
+     "容量",
+     "64 GB（32G×2）"
+    ],
+    [
+     "频率",
+     "6000 MT/s"
+    ],
+    [
+     "时序",
+     "CL36-44-44-96"
+    ],
+    [
+     "电压",
+     "1.35 V"
+    ],
+    [
+     "高度",
+     "35 mm"
+    ],
+    [
+     "灯效",
+     "无 / 可选 ARGB"
+    ],
+    [
+     "质保",
+     "终身保固"
+    ]
+   ]
+  },
+  {
+   "id": "ssd-sn580-1t",
+   "category": "ssd",
+   "brand": "WD",
+   "model": "Blue SN580 1TB",
+   "name": "西部数据 SN580 1TB",
+   "price_ref": 399,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": 1000,
+   "speed_mhz": null,
+   "interface": "M.2 NVMe PCIe 4.0",
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "1000GB M.2 NVMe PCIe 4.0 固态，顺序读写 4150/4150 MB/s。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "容量",
+     "1000 GB"
+    ],
+    [
+     "接口",
+     "M.2 NVMe PCIe 4.0"
+    ],
+    [
+     "形态",
+     "M.2 2280"
+    ],
+    [
+     "顺序读取",
+     "4150 MB/s"
+    ],
+    [
+     "顺序写入",
+     "4150 MB/s"
+    ],
+    [
+     "闪存",
+     "BiCS5 TLC"
+    ],
+    [
+     "缓存",
+     "无独立缓存（HMB）"
+    ],
+    [
+     "质保",
+     "5 年质保"
+    ]
+   ]
+  },
+  {
+   "id": "ssd-tiplus7100-1t",
+   "category": "ssd",
+   "brand": "致态",
+   "model": "TiPlus7100 1TB",
+   "name": "致态 TiPlus7100 1TB",
+   "price_ref": 429,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": 1000,
+   "speed_mhz": null,
+   "interface": "M.2 NVMe PCIe 4.0",
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "1000GB M.2 NVMe PCIe 4.0 固态，顺序读写 7000/6000 MB/s。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "容量",
+     "1000 GB"
+    ],
+    [
+     "接口",
+     "M.2 NVMe PCIe 4.0"
+    ],
+    [
+     "形态",
+     "M.2 2280"
+    ],
+    [
+     "顺序读取",
+     "7000 MB/s"
+    ],
+    [
+     "顺序写入",
+     "6000 MB/s"
+    ],
+    [
+     "闪存",
+     "长江存储 TLC"
+    ],
+    [
+     "缓存",
+     "无独立缓存（HMB）"
+    ],
+    [
+     "质保",
+     "5 年质保"
+    ]
+   ]
+  },
+  {
+   "id": "ssd-kc3000-1t",
+   "category": "ssd",
+   "brand": "Kingston",
+   "model": "KC3000 1TB",
+   "name": "金士顿 KC3000 1TB",
+   "price_ref": 599,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": 1000,
+   "speed_mhz": null,
+   "interface": "M.2 NVMe PCIe 4.0",
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "1000GB M.2 NVMe PCIe 4.0 固态，顺序读写 7000/6000 MB/s。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "容量",
+     "1000 GB"
+    ],
+    [
+     "接口",
+     "M.2 NVMe PCIe 4.0"
+    ],
+    [
+     "形态",
+     "M.2 2280"
+    ],
+    [
+     "顺序读取",
+     "7000 MB/s"
+    ],
+    [
+     "顺序写入",
+     "6000 MB/s"
+    ],
+    [
+     "闪存",
+     "TLC"
+    ],
+    [
+     "缓存",
+     "独立 DRAM"
+    ],
+    [
+     "质保",
+     "5 年质保"
+    ]
+   ]
+  },
+  {
+   "id": "ssd-870evo-1t",
+   "category": "ssd",
+   "brand": "Samsung",
+   "model": "870 EVO 1TB",
+   "name": "三星 870 EVO 1TB SATA",
+   "price_ref": 599,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": 1000,
+   "speed_mhz": null,
+   "interface": "SATA",
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "SATA 老平台升级 / 仓库盘首选。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "容量",
+     "1000 GB"
+    ],
+    [
+     "接口",
+     "SATA 6Gb/s"
+    ],
+    [
+     "形态",
+     "2.5 英寸"
+    ],
+    [
+     "顺序读取",
+     "560 MB/s"
+    ],
+    [
+     "顺序写入",
+     "530 MB/s"
+    ],
+    [
+     "闪存",
+     "三星 V-NAND TLC"
+    ],
+    [
+     "缓存",
+     "1GB LPDDR4"
+    ],
+    [
+     "质保",
+     "5 年"
+    ]
+   ]
+  },
+  {
+   "id": "hdd-4t",
+   "category": "ssd",
+   "brand": "Seagate",
+   "model": "Barracuda 4TB",
+   "name": "希捷 4TB 机械硬盘",
+   "price_ref": 599,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": 4000,
+   "speed_mhz": null,
+   "interface": "SATA",
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "大容量仓库盘，适合存放素材与游戏。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "容量",
+     "4 TB"
+    ],
+    [
+     "接口",
+     "SATA 6Gb/s"
+    ],
+    [
+     "转速",
+     "5400 RPM"
+    ],
+    [
+     "缓存",
+     "256 MB"
+    ],
+    [
+     "记录技术",
+     "CMR"
+    ],
+    [
+     "形态",
+     "3.5 英寸"
+    ],
+    [
+     "质保",
+     "2 年"
+    ]
+   ]
+  },
+  {
+   "id": "ssd-tiplus7100-2t",
+   "category": "ssd",
+   "brand": "致态",
+   "model": "TiPlus7100 2TB",
+   "name": "致态 TiPlus7100 2TB",
+   "price_ref": 799,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": 2000,
+   "speed_mhz": null,
+   "interface": "M.2 NVMe PCIe 4.0",
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "2000GB M.2 NVMe PCIe 4.0 固态，顺序读写 7000/6000 MB/s。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "容量",
+     "2000 GB"
+    ],
+    [
+     "接口",
+     "M.2 NVMe PCIe 4.0"
+    ],
+    [
+     "形态",
+     "M.2 2280"
+    ],
+    [
+     "顺序读取",
+     "7000 MB/s"
+    ],
+    [
+     "顺序写入",
+     "6000 MB/s"
+    ],
+    [
+     "闪存",
+     "长江存储 TLC"
+    ],
+    [
+     "缓存",
+     "无独立缓存（HMB）"
+    ],
+    [
+     "质保",
+     "5 年质保"
+    ]
+   ]
+  },
+  {
+   "id": "ssd-sn850x-2t",
+   "category": "ssd",
+   "brand": "WD",
+   "model": "Black SN850X 2TB",
+   "name": "西部数据 SN850X 2TB",
+   "price_ref": 999,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": 2000,
+   "speed_mhz": null,
+   "interface": "M.2 NVMe PCIe 4.0",
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "2000GB M.2 NVMe PCIe 4.0 固态，顺序读写 7300/6600 MB/s。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "容量",
+     "2000 GB"
+    ],
+    [
+     "接口",
+     "M.2 NVMe PCIe 4.0"
+    ],
+    [
+     "形态",
+     "M.2 2280"
+    ],
+    [
+     "顺序读取",
+     "7300 MB/s"
+    ],
+    [
+     "顺序写入",
+     "6600 MB/s"
+    ],
+    [
+     "闪存",
+     "BiCS5 TLC"
+    ],
+    [
+     "缓存",
+     "独立 DRAM"
+    ],
+    [
+     "质保",
+     "5 年质保"
+    ]
+   ]
+  },
+  {
+   "id": "ssd-990pro-2t",
+   "category": "ssd",
+   "brand": "Samsung",
+   "model": "990 PRO 2TB",
+   "name": "三星 990 PRO 2TB",
+   "price_ref": 1299,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": 2000,
+   "speed_mhz": null,
+   "interface": "M.2 NVMe PCIe 4.0",
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "2000GB M.2 NVMe PCIe 4.0 固态，顺序读写 7450/6900 MB/s。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "容量",
+     "2000 GB"
+    ],
+    [
+     "接口",
+     "M.2 NVMe PCIe 4.0"
+    ],
+    [
+     "形态",
+     "M.2 2280"
+    ],
+    [
+     "顺序读取",
+     "7450 MB/s"
+    ],
+    [
+     "顺序写入",
+     "6900 MB/s"
+    ],
+    [
+     "闪存",
+     "三星 V-NAND TLC"
+    ],
+    [
+     "缓存",
+     "独立 DRAM"
+    ],
+    [
+     "质保",
+     "5 年质保"
+    ]
+   ]
+  },
+  {
+   "id": "hdd-8t",
+   "category": "ssd",
+   "brand": "Seagate",
+   "model": "Exos 8TB",
+   "name": "希捷 8TB 企业级硬盘",
+   "price_ref": 1299,
+   "socket": null,
+   "chipset": null,
+   "form_factor": null,
+   "memory_type": null,
+   "memory_slots": null,
+   "max_memory_gb": null,
+   "max_memory_speed": null,
+   "m2_slots": null,
+   "sata_ports": null,
+   "pcie": null,
+   "wattage": null,
+   "tdp": null,
+   "recommended_psu": null,
+   "length_mm": null,
+   "height_mm": null,
+   "radiator_mm": null,
+   "capacity_gb": 8000,
+   "speed_mhz": null,
+   "interface": "SATA",
+   "supported_sockets": null,
+   "max_gpu_length": null,
+   "max_cooler_height": null,
+   "psu_form_factor": null,
+   "fan_size": null,
+   "color": null,
+   "jd_sku": null,
+   "desc": "企业级 8TB 大容量，NAS / 仓库盘。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "容量",
+     "8 TB"
+    ],
+    [
+     "接口",
+     "SATA 6Gb/s"
+    ],
+    [
+     "转速",
+     "7200 RPM"
+    ],
+    [
+     "缓存",
+     "256 MB"
+    ],
+    [
+     "记录技术",
+     "CMR"
+    ],
+    [
+     "形态",
+     "3.5 英寸"
+    ],
+    [
+     "质保",
+     "5 年"
+    ]
+   ]
+  }
+ ],
+ "laptops": [
+  {
+   "id": "lap-redmibook-pro14",
+   "brand": "小米",
+   "model": "RedmiBook Pro 14",
+   "name": "小米 RedmiBook Pro 14",
+   "cpu": "Ultra 5 125H",
+   "gpu": "Arc 核显",
+   "ram_gb": 16,
+   "storage_gb": 512,
+   "screen": "14 英寸 2.8K 120Hz",
+   "weight_kg": 1.45,
+   "battery_wh": 80,
+   "price_ref": 4599,
+   "tags": "轻薄本,性价比,学生",
+   "desc": "小米 RedmiBook Pro 14，Ultra 5 125H + Arc 核显，14 英寸 2.8K 120Hz 屏幕，适合轻薄本。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "处理器",
+     "Ultra 5 125H"
+    ],
+    [
+     "显卡",
+     "Arc 核显"
+    ],
+    [
+     "内存",
+     "16 GB"
+    ],
+    [
+     "硬盘",
+     "512 GB"
+    ],
+    [
+     "屏幕",
+     "14 英寸 2.8K 120Hz"
+    ],
+    [
+     "重量",
+     "1.45 kg"
+    ],
+    [
+     "电池",
+     "80 Wh"
+    ],
+    [
+     "接口",
+     "USB-C / USB-A / HDMI / 3.5mm"
+    ],
+    [
+     "散热",
+     "双风扇双热管"
+    ],
+    [
+     "系统",
+     "Windows 11 家庭中文版"
+    ]
+   ]
+  },
+  {
+   "id": "lap-lenovo-xiaoxin-pro14",
+   "brand": "联想",
+   "model": "小新 Pro 14 2025",
+   "name": "联想 小新 Pro 14 2025",
+   "cpu": "Ultra 5 225H",
+   "gpu": "Arc 130T 核显",
+   "ram_gb": 32,
+   "storage_gb": 1000,
+   "screen": "14 英寸 2.8K 120Hz",
+   "weight_kg": 1.39,
+   "battery_wh": 75,
+   "price_ref": 5299,
+   "tags": "轻薄本,办公,学生",
+   "desc": "联想 小新 Pro 14 2025，Ultra 5 225H + Arc 130T 核显，14 英寸 2.8K 120Hz 屏幕，适合轻薄本。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "处理器",
+     "Ultra 5 225H"
+    ],
+    [
+     "显卡",
+     "Arc 130T 核显"
+    ],
+    [
+     "内存",
+     "32 GB"
+    ],
+    [
+     "硬盘",
+     "1000 GB"
+    ],
+    [
+     "屏幕",
+     "14 英寸 2.8K 120Hz"
+    ],
+    [
+     "重量",
+     "1.39 kg"
+    ],
+    [
+     "电池",
+     "75 Wh"
+    ],
+    [
+     "接口",
+     "USB-C / USB-A / HDMI / 3.5mm"
+    ],
+    [
+     "散热",
+     "双风扇双热管"
+    ],
+    [
+     "系统",
+     "Windows 11 家庭中文版"
+    ]
+   ]
+  },
+  {
+   "id": "lap-huawei-matebook14",
+   "brand": "华为",
+   "model": "MateBook 14",
+   "name": "华为 MateBook 14",
+   "cpu": "Ultra 5 125H",
+   "gpu": "Arc 核显",
+   "ram_gb": 16,
+   "storage_gb": 1000,
+   "screen": "14.2 英寸 2.8K 120Hz",
+   "weight_kg": 1.31,
+   "battery_wh": 70,
+   "price_ref": 5299,
+   "tags": "轻薄本,办公,学生",
+   "desc": "华为 MateBook 14，Ultra 5 125H + Arc 核显，14.2 英寸 2.8K 120Hz 屏幕，适合轻薄本。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "处理器",
+     "Ultra 5 125H"
+    ],
+    [
+     "显卡",
+     "Arc 核显"
+    ],
+    [
+     "内存",
+     "16 GB"
+    ],
+    [
+     "硬盘",
+     "1000 GB"
+    ],
+    [
+     "屏幕",
+     "14.2 英寸 2.8K 120Hz"
+    ],
+    [
+     "重量",
+     "1.31 kg"
+    ],
+    [
+     "电池",
+     "70 Wh"
+    ],
+    [
+     "接口",
+     "USB-C / USB-A / HDMI / 3.5mm"
+    ],
+    [
+     "散热",
+     "双风扇双热管"
+    ],
+    [
+     "系统",
+     "Windows 11 家庭中文版"
+    ]
+   ]
+  },
+  {
+   "id": "lap-dell-14plus",
+   "brand": "戴尔",
+   "model": "灵越 14 Plus",
+   "name": "戴尔 灵越 14 Plus",
+   "cpu": "Ultra 7 155H",
+   "gpu": "RTX 4050 6G",
+   "ram_gb": 32,
+   "storage_gb": 1000,
+   "screen": "14 英寸 2.8K 90Hz",
+   "weight_kg": 1.6,
+   "battery_wh": 75,
+   "price_ref": 6499,
+   "tags": "全能本,创作",
+   "desc": "戴尔 灵越 14 Plus，Ultra 7 155H + RTX 4050 6G，14 英寸 2.8K 90Hz 屏幕，适合全能本。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "处理器",
+     "Ultra 7 155H"
+    ],
+    [
+     "显卡",
+     "RTX 4050 6G"
+    ],
+    [
+     "内存",
+     "32 GB"
+    ],
+    [
+     "硬盘",
+     "1000 GB"
+    ],
+    [
+     "屏幕",
+     "14 英寸 2.8K 90Hz"
+    ],
+    [
+     "重量",
+     "1.6 kg"
+    ],
+    [
+     "电池",
+     "75 Wh"
+    ],
+    [
+     "接口",
+     "USB-C / USB-A / HDMI / 3.5mm"
+    ],
+    [
+     "散热",
+     "双风扇双热管"
+    ],
+    [
+     "系统",
+     "Windows 11 家庭中文版"
+    ]
+   ]
+  },
+  {
+   "id": "lap-asus-tuf",
+   "brand": "华硕",
+   "model": "天选 5 Pro",
+   "name": "华硕 天选 5 Pro",
+   "cpu": "R7-8845H",
+   "gpu": "RTX 4060 8G",
+   "ram_gb": 16,
+   "storage_gb": 1000,
+   "screen": "16 英寸 2.5K 165Hz",
+   "weight_kg": 2.2,
+   "battery_wh": 90,
+   "price_ref": 6999,
+   "tags": "游戏本,全能",
+   "desc": "华硕 天选 5 Pro，R7-8845H + RTX 4060 8G，16 英寸 2.5K 165Hz 屏幕，适合游戏本。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "处理器",
+     "R7-8845H"
+    ],
+    [
+     "显卡",
+     "RTX 4060 8G"
+    ],
+    [
+     "内存",
+     "16 GB"
+    ],
+    [
+     "硬盘",
+     "1000 GB"
+    ],
+    [
+     "屏幕",
+     "16 英寸 2.5K 165Hz"
+    ],
+    [
+     "重量",
+     "2.2 kg"
+    ],
+    [
+     "电池",
+     "90 Wh"
+    ],
+    [
+     "接口",
+     "USB-C / USB-A / HDMI / 3.5mm"
+    ],
+    [
+     "散热",
+     "双风扇双热管"
+    ],
+    [
+     "系统",
+     "Windows 11 家庭中文版"
+    ]
+   ]
+  },
+  {
+   "id": "lap-mechrevo",
+   "brand": "机械革命",
+   "model": "极光 X",
+   "name": "机械革命 极光 X",
+   "cpu": "i7-14650HX",
+   "gpu": "RTX 4070 8G",
+   "ram_gb": 16,
+   "storage_gb": 1000,
+   "screen": "16 英寸 2.5K 165Hz",
+   "weight_kg": 2.4,
+   "battery_wh": 80,
+   "price_ref": 6999,
+   "tags": "游戏本,高性能,性价比",
+   "desc": "机械革命 极光 X，i7-14650HX + RTX 4070 8G，16 英寸 2.5K 165Hz 屏幕，适合游戏本。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "处理器",
+     "i7-14650HX"
+    ],
+    [
+     "显卡",
+     "RTX 4070 8G"
+    ],
+    [
+     "内存",
+     "16 GB"
+    ],
+    [
+     "硬盘",
+     "1000 GB"
+    ],
+    [
+     "屏幕",
+     "16 英寸 2.5K 165Hz"
+    ],
+    [
+     "重量",
+     "2.4 kg"
+    ],
+    [
+     "电池",
+     "80 Wh"
+    ],
+    [
+     "接口",
+     "USB-C / USB-A / HDMI / 3.5mm"
+    ],
+    [
+     "散热",
+     "双风扇双热管"
+    ],
+    [
+     "系统",
+     "Windows 11 家庭中文版"
+    ]
+   ]
+  },
+  {
+   "id": "lap-hp-omen",
+   "brand": "惠普",
+   "model": "暗影精灵 10",
+   "name": "惠普 暗影精灵 10",
+   "cpu": "i7-14650HX",
+   "gpu": "RTX 4060 8G",
+   "ram_gb": 16,
+   "storage_gb": 1000,
+   "screen": "16 英寸 2.5K 240Hz",
+   "weight_kg": 2.3,
+   "battery_wh": 83,
+   "price_ref": 7299,
+   "tags": "游戏本,电竞",
+   "desc": "惠普 暗影精灵 10，i7-14650HX + RTX 4060 8G，16 英寸 2.5K 240Hz 屏幕，适合游戏本。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "处理器",
+     "i7-14650HX"
+    ],
+    [
+     "显卡",
+     "RTX 4060 8G"
+    ],
+    [
+     "内存",
+     "16 GB"
+    ],
+    [
+     "硬盘",
+     "1000 GB"
+    ],
+    [
+     "屏幕",
+     "16 英寸 2.5K 240Hz"
+    ],
+    [
+     "重量",
+     "2.3 kg"
+    ],
+    [
+     "电池",
+     "83 Wh"
+    ],
+    [
+     "接口",
+     "USB-C / USB-A / HDMI / 3.5mm"
+    ],
+    [
+     "散热",
+     "双风扇双热管"
+    ],
+    [
+     "系统",
+     "Windows 11 家庭中文版"
+    ]
+   ]
+  },
+  {
+   "id": "lap-lenovo-y7000p",
+   "brand": "联想",
+   "model": "拯救者 Y7000P 2025",
+   "name": "联想 拯救者 Y7000P 2025",
+   "cpu": "i7-14650HX",
+   "gpu": "RTX 4060 8G",
+   "ram_gb": 16,
+   "storage_gb": 1000,
+   "screen": "16 英寸 2.5K 165Hz",
+   "weight_kg": 2.35,
+   "battery_wh": 80,
+   "price_ref": 7499,
+   "tags": "游戏本,高性能",
+   "desc": "联想 拯救者 Y7000P 2025，i7-14650HX + RTX 4060 8G，16 英寸 2.5K 165Hz 屏幕，适合游戏本。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "处理器",
+     "i7-14650HX"
+    ],
+    [
+     "显卡",
+     "RTX 4060 8G"
+    ],
+    [
+     "内存",
+     "16 GB"
+    ],
+    [
+     "硬盘",
+     "1000 GB"
+    ],
+    [
+     "屏幕",
+     "16 英寸 2.5K 165Hz"
+    ],
+    [
+     "重量",
+     "2.35 kg"
+    ],
+    [
+     "电池",
+     "80 Wh"
+    ],
+    [
+     "接口",
+     "USB-C / USB-A / HDMI / 3.5mm"
+    ],
+    [
+     "散热",
+     "双风扇双热管"
+    ],
+    [
+     "系统",
+     "Windows 11 家庭中文版"
+    ]
+   ]
+  },
+  {
+   "id": "lap-rog-strix",
+   "brand": "ROG",
+   "model": "魔霸新锐 2025",
+   "name": "ROG 魔霸新锐 2025",
+   "cpu": "R9-8945HX",
+   "gpu": "RTX 4060 8G",
+   "ram_gb": 16,
+   "storage_gb": 1000,
+   "screen": "16 英寸 2.5K 240Hz",
+   "weight_kg": 2.3,
+   "battery_wh": 90,
+   "price_ref": 8499,
+   "tags": "游戏本,电竞",
+   "desc": "ROG 魔霸新锐 2025，R9-8945HX + RTX 4060 8G，16 英寸 2.5K 240Hz 屏幕，适合游戏本。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "处理器",
+     "R9-8945HX"
+    ],
+    [
+     "显卡",
+     "RTX 4060 8G"
+    ],
+    [
+     "内存",
+     "16 GB"
+    ],
+    [
+     "硬盘",
+     "1000 GB"
+    ],
+    [
+     "屏幕",
+     "16 英寸 2.5K 240Hz"
+    ],
+    [
+     "重量",
+     "2.3 kg"
+    ],
+    [
+     "电池",
+     "90 Wh"
+    ],
+    [
+     "接口",
+     "USB-C / USB-A / HDMI / 3.5mm"
+    ],
+    [
+     "散热",
+     "双风扇双热管"
+    ],
+    [
+     "系统",
+     "Windows 11 家庭中文版"
+    ]
+   ]
+  },
+  {
+   "id": "lap-mba13",
+   "brand": "Apple",
+   "model": "MacBook Air 13 M3",
+   "name": "MacBook Air 13 M3",
+   "cpu": "Apple M3",
+   "gpu": "10 核 GPU",
+   "ram_gb": 16,
+   "storage_gb": 512,
+   "screen": "13.6 英寸 Liquid 视网膜",
+   "weight_kg": 1.24,
+   "battery_wh": 52,
+   "price_ref": 8999,
+   "tags": "轻薄本,办公,长续航",
+   "desc": "Apple MacBook Air 13 M3，Apple M3 + 10 核 GPU，13.6 英寸 Liquid 视网膜 屏幕，适合轻薄本。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "处理器",
+     "Apple M3"
+    ],
+    [
+     "显卡",
+     "10 核 GPU"
+    ],
+    [
+     "内存",
+     "16 GB"
+    ],
+    [
+     "硬盘",
+     "512 GB"
+    ],
+    [
+     "屏幕",
+     "13.6 英寸 Liquid 视网膜"
+    ],
+    [
+     "重量",
+     "1.24 kg"
+    ],
+    [
+     "电池",
+     "52 Wh"
+    ],
+    [
+     "接口",
+     "USB-C / USB-A / HDMI / 3.5mm"
+    ],
+    [
+     "散热",
+     "双风扇双热管"
+    ],
+    [
+     "系统",
+     "Windows 11 家庭中文版"
+    ]
+   ]
+  },
+  {
+   "id": "lap-thinkpad-x1",
+   "brand": "ThinkPad",
+   "model": "X1 Carbon 2024",
+   "name": "ThinkPad X1 Carbon 2024",
+   "cpu": "Ultra 7 155U",
+   "gpu": "Arc 核显",
+   "ram_gb": 32,
+   "storage_gb": 1000,
+   "screen": "14 英寸 2.8K OLED",
+   "weight_kg": 1.09,
+   "battery_wh": 57,
+   "price_ref": 12999,
+   "tags": "商务本,轻薄,长续航",
+   "desc": "ThinkPad X1 Carbon 2024，Ultra 7 155U + Arc 核显，14 英寸 2.8K OLED 屏幕，适合商务本。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "处理器",
+     "Ultra 7 155U"
+    ],
+    [
+     "显卡",
+     "Arc 核显"
+    ],
+    [
+     "内存",
+     "32 GB"
+    ],
+    [
+     "硬盘",
+     "1000 GB"
+    ],
+    [
+     "屏幕",
+     "14 英寸 2.8K OLED"
+    ],
+    [
+     "重量",
+     "1.09 kg"
+    ],
+    [
+     "电池",
+     "57 Wh"
+    ],
+    [
+     "接口",
+     "USB-C / USB-A / HDMI / 3.5mm"
+    ],
+    [
+     "散热",
+     "双风扇双热管"
+    ],
+    [
+     "系统",
+     "Windows 11 家庭中文版"
+    ]
+   ]
+  },
+  {
+   "id": "lap-mbp14",
+   "brand": "Apple",
+   "model": "MacBook Pro 14 M4 Pro",
+   "name": "MacBook Pro 14 M4 Pro",
+   "cpu": "Apple M4 Pro",
+   "gpu": "16 核 GPU",
+   "ram_gb": 24,
+   "storage_gb": 512,
+   "screen": "14.2 英寸 XDR 120Hz",
+   "weight_kg": 1.6,
+   "battery_wh": 72,
+   "price_ref": 14999,
+   "tags": "全能本,创作,专业",
+   "desc": "Apple MacBook Pro 14 M4 Pro，Apple M4 Pro + 16 核 GPU，14.2 英寸 XDR 120Hz 屏幕，适合全能本。",
+   "updated_at": "2026-12-05 00:05:00",
+   "specs": [
+    [
+     "处理器",
+     "Apple M4 Pro"
+    ],
+    [
+     "显卡",
+     "16 核 GPU"
+    ],
+    [
+     "内存",
+     "24 GB"
+    ],
+    [
+     "硬盘",
+     "512 GB"
+    ],
+    [
+     "屏幕",
+     "14.2 英寸 XDR 120Hz"
+    ],
+    [
+     "重量",
+     "1.6 kg"
+    ],
+    [
+     "电池",
+     "72 Wh"
+    ],
+    [
+     "接口",
+     "USB-C / USB-A / HDMI / 3.5mm"
+    ],
+    [
+     "散热",
+     "双风扇双热管"
+    ],
+    [
+     "系统",
+     "Windows 11 家庭中文版"
+    ]
+   ]
   }
  ],
  "note": "Computer Guide 云端参考价；平台实时价需接入官方联盟 API / 聚合服务。"
