@@ -1,0 +1,3247 @@
+{
+ "updated_at": "2026-12-05 00:05:00",
+ "schema": 1,
+ "prices": [
+  {
+   "product_id": "cpu-r5-7500f",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 999,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-r5-7500f",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 1019,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-r5-7500f",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 1004,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-r5-7500f",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 964,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-r5-7600",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 1299,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-r5-7600",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 1325,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-r5-7600",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 1305,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-r5-7600",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 1254,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-r7-7800x3d",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 2499,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-r7-7800x3d",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 2549,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-r7-7800x3d",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 2511,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-r7-7800x3d",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 2412,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-r7-9700x",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 2199,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-r7-9700x",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 2243,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-r7-9700x",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 2210,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-r7-9700x",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 2122,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-r9-7950x3d",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 4599,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-r9-7950x3d",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 4691,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-r9-7950x3d",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 4622,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-r9-7950x3d",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 4438,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-i5-12400f",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 749,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-i5-12400f",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 764,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-i5-12400f",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 753,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-i5-12400f",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 723,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-i5-14600kf",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 1699,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-i5-14600kf",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 1733,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-i5-14600kf",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 1707,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-i5-14600kf",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 1640,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-i7-14700kf",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 2399,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-i7-14700kf",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 2447,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-i7-14700kf",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 2411,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-i7-14700kf",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 2315,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-i9-14900k",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 3599,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-i9-14900k",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 3671,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-i9-14900k",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 3617,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cpu-i9-14900k",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 3473,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-asus-b650m-plus",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 1099,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-asus-b650m-plus",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 1121,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-asus-b650m-plus",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 1104,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-asus-b650m-plus",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 1061,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-msi-b650m-mortar",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 1199,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-msi-b650m-mortar",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 1223,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-msi-b650m-mortar",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 1205,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-msi-b650m-mortar",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 1157,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-gigabyte-b650m-aorus",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 999,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-gigabyte-b650m-aorus",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 1019,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-gigabyte-b650m-aorus",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 1004,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-gigabyte-b650m-aorus",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 964,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-asus-b650-a",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 1699,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-asus-b650-a",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 1733,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-asus-b650-a",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 1707,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-asus-b650-a",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 1640,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-asus-b760m-d4",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 899,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-asus-b760m-d4",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 917,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-asus-b760m-d4",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 903,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-asus-b760m-d4",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 868,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-msi-b760m-d5",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 1099,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-msi-b760m-d5",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 1121,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-msi-b760m-d5",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 1104,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-msi-b760m-d5",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 1061,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-asus-z790",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 1799,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-asus-z790",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 1835,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-asus-z790",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 1808,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-asus-z790",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 1736,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-asrock-b760m-hdv",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 699,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-asrock-b760m-hdv",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 713,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-asrock-b760m-hdv",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 702,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-asrock-b760m-hdv",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 675,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-gigabyte-b650i",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 1499,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-gigabyte-b650i",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 1529,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-gigabyte-b650i",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 1506,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-gigabyte-b650i",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 1447,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-asus-h610m",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 499,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-asus-h610m",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 509,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-asus-h610m",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 501,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "mb-asus-h610m",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 482,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rtx4060",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 2199,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rtx4060",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 2243,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rtx4060",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 2210,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rtx4060",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 2122,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rtx4060ti",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 2999,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rtx4060ti",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 3059,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rtx4060ti",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 3014,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rtx4060ti",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 2894,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rtx4070s",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 4599,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rtx4070s",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 4691,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rtx4070s",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 4622,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rtx4070s",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 4438,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rtx4070tis",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 6299,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rtx4070tis",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 6425,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rtx4070tis",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 6330,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rtx4070tis",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 6079,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rtx4080s",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 8299,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rtx4080s",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 8465,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rtx4080s",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 8340,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rtx4080s",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 8009,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rtx4090",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 15999,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rtx4090",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 16319,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rtx4090",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 16079,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rtx4090",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 15439,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rx7600",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 1799,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rx7600",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 1835,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rx7600",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 1808,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rx7600",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 1736,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rx7800xt",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 3799,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rx7800xt",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 3875,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rx7800xt",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 3818,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rx7800xt",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 3666,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rx7900gre",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 4299,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rx7900gre",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 4385,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rx7900gre",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 4320,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "gpu-rx7900gre",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 4149,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d5-16-6000",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 399,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d5-16-6000",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 407,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d5-16-6000",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 401,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d5-16-6000",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 385,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d5-32-6000",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 699,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d5-32-6000",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 713,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d5-32-6000",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 702,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d5-32-6000",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 675,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d5-32-6400",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 799,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d5-32-6400",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 815,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d5-32-6400",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 803,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d5-32-6400",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 771,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d5-64-6000",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 1499,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d5-64-6000",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 1529,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d5-64-6000",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 1506,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d5-64-6000",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 1447,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d4-16-3200",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 259,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d4-16-3200",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 264,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d4-16-3200",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 260,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d4-16-3200",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 250,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d4-32-3600",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 499,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d4-32-3600",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 509,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d4-32-3600",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 501,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d4-32-3600",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 482,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d5-32-7200",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 1099,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d5-32-7200",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 1121,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d5-32-7200",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 1104,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ram-d5-32-7200",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 1061,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-tiplus7100-1t",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 429,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-tiplus7100-1t",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 438,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-tiplus7100-1t",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 431,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-tiplus7100-1t",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 414,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-tiplus7100-2t",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 799,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-tiplus7100-2t",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 815,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-tiplus7100-2t",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 803,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-tiplus7100-2t",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 771,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-sn580-1t",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 399,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-sn580-1t",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 407,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-sn580-1t",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 401,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-sn580-1t",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 385,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-sn850x-2t",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 999,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-sn850x-2t",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 1019,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-sn850x-2t",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 1004,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-sn850x-2t",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 964,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-990pro-2t",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 1299,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-990pro-2t",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 1325,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-990pro-2t",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 1305,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-990pro-2t",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 1254,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-kc3000-1t",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 599,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-kc3000-1t",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 611,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-kc3000-1t",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 602,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-kc3000-1t",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 578,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-870evo-1t",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 599,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-870evo-1t",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 611,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-870evo-1t",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 602,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "ssd-870evo-1t",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 578,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "hdd-4t",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 599,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "hdd-4t",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 611,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "hdd-4t",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 602,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "hdd-4t",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 578,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "hdd-8t",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 1299,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "hdd-8t",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 1325,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "hdd-8t",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 1305,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "hdd-8t",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 1254,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-gw-550",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 399,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-gw-550",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 407,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-gw-550",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 401,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-gw-550",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 385,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-sf-650",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 499,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-sf-650",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 509,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-sf-650",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 501,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-sf-650",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 482,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-seasonic-750",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 799,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-seasonic-750",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 815,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-seasonic-750",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 803,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-seasonic-750",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 771,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-corsair-850",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 999,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-corsair-850",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 1019,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-corsair-850",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 1004,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-corsair-850",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 964,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-gw-1000",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 899,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-gw-1000",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 917,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-gw-1000",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 903,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-gw-1000",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 868,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-cm-650sfx",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 699,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-cm-650sfx",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 713,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-cm-650sfx",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 702,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-cm-650sfx",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 675,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-bq-750",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 899,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-bq-750",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 917,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-bq-750",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 903,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "psu-bq-750",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 868,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cool-pa120",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 159,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cool-pa120",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 162,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cool-pa120",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 160,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cool-pa120",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 153,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cool-ak620",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 299,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cool-ak620",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 305,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cool-ak620",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 300,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cool-ak620",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 289,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cool-fc140",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 399,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cool-fc140",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 407,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cool-fc140",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 401,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cool-fc140",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 385,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cool-id240",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 299,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cool-id240",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 305,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cool-id240",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 300,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cool-id240",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 289,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cool-ls520",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 399,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cool-ls520",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 407,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cool-ls520",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 401,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cool-ls520",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 385,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cool-arctic360",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 899,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cool-arctic360",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 917,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cool-arctic360",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 903,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "cool-arctic360",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 868,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-sama-m2",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 179,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-sama-m2",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 183,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-sama-m2",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 180,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-sama-m2",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 173,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-dc-ch370",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 299,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-dc-ch370",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 305,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-dc-ch370",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 300,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-dc-ch370",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 289,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-lianli-216",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 499,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-lianli-216",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 509,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-lianli-216",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 501,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-lianli-216",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 482,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-fractal-north",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 1099,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-fractal-north",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 1121,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-fractal-north",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 1104,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-fractal-north",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 1061,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-itx-a4",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 499,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-itx-a4",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 509,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-itx-a4",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 501,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-itx-a4",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 482,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-cm-q300l",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 299,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-cm-q300l",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 305,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-cm-q300l",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 300,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-cm-q300l",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 289,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-nzxt-h5",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 599,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-nzxt-h5",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 611,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-nzxt-h5",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 602,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "case-nzxt-h5",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 578,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "fan-arctic-p12",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 49,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "fan-arctic-p12",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 50,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "fan-arctic-p12",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 49,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "fan-arctic-p12",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 47,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "fan-arctic-p14",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 69,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "fan-arctic-p14",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 70,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "fan-arctic-p14",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 69,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "fan-arctic-p14",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 67,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "fan-lianli-sl120",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 149,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "fan-lianli-sl120",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 152,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "fan-lianli-sl120",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 150,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "fan-lianli-sl120",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 144,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "fan-dc-fk120",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 39,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "fan-dc-fk120",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 40,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "fan-dc-fk120",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 39,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "fan-dc-fk120",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 38,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "fan-tr-c12c",
+   "kind": "part",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 39,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "fan-tr-c12c",
+   "kind": "part",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 40,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "fan-tr-c12c",
+   "kind": "part",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 39,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "fan-tr-c12c",
+   "kind": "part",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 38,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-lenovo-xiaoxin-pro14",
+   "kind": "laptop",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 5299,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-lenovo-xiaoxin-pro14",
+   "kind": "laptop",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 5405,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-lenovo-xiaoxin-pro14",
+   "kind": "laptop",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 5325,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-lenovo-xiaoxin-pro14",
+   "kind": "laptop",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 5114,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-lenovo-y7000p",
+   "kind": "laptop",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 7499,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-lenovo-y7000p",
+   "kind": "laptop",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 7649,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-lenovo-y7000p",
+   "kind": "laptop",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 7536,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-lenovo-y7000p",
+   "kind": "laptop",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 7237,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-rog-strix",
+   "kind": "laptop",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 8499,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-rog-strix",
+   "kind": "laptop",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 8669,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-rog-strix",
+   "kind": "laptop",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 8541,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-rog-strix",
+   "kind": "laptop",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 8202,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-asus-tuf",
+   "kind": "laptop",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 6999,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-asus-tuf",
+   "kind": "laptop",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 7139,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-asus-tuf",
+   "kind": "laptop",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 7034,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-asus-tuf",
+   "kind": "laptop",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 6754,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-hp-omen",
+   "kind": "laptop",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 7299,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-hp-omen",
+   "kind": "laptop",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 7445,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-hp-omen",
+   "kind": "laptop",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 7335,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-hp-omen",
+   "kind": "laptop",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 7044,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-dell-14plus",
+   "kind": "laptop",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 6499,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-dell-14plus",
+   "kind": "laptop",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 6629,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-dell-14plus",
+   "kind": "laptop",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 6531,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-dell-14plus",
+   "kind": "laptop",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 6272,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-mba13",
+   "kind": "laptop",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 8999,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-mba13",
+   "kind": "laptop",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 9179,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-mba13",
+   "kind": "laptop",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 9044,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-mba13",
+   "kind": "laptop",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 8684,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-mbp14",
+   "kind": "laptop",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 14999,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-mbp14",
+   "kind": "laptop",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 15299,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-mbp14",
+   "kind": "laptop",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 15074,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-mbp14",
+   "kind": "laptop",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 14474,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-huawei-matebook14",
+   "kind": "laptop",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 5299,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-huawei-matebook14",
+   "kind": "laptop",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 5405,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-huawei-matebook14",
+   "kind": "laptop",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 5325,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-huawei-matebook14",
+   "kind": "laptop",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 5114,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-redmibook-pro14",
+   "kind": "laptop",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 4599,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-redmibook-pro14",
+   "kind": "laptop",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 4691,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-redmibook-pro14",
+   "kind": "laptop",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 4622,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-redmibook-pro14",
+   "kind": "laptop",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 4438,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-thinkpad-x1",
+   "kind": "laptop",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 12999,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-thinkpad-x1",
+   "kind": "laptop",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 13259,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-thinkpad-x1",
+   "kind": "laptop",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 13064,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-thinkpad-x1",
+   "kind": "laptop",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 12544,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-mechrevo",
+   "kind": "laptop",
+   "platform": "jd",
+   "shop": "京东自营",
+   "price": 6999,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-mechrevo",
+   "kind": "laptop",
+   "platform": "tmall",
+   "shop": "天猫旗舰店",
+   "price": 7139,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-mechrevo",
+   "kind": "laptop",
+   "platform": "taobao",
+   "shop": "淘宝旗舰店",
+   "price": 7034,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-mechrevo",
+   "kind": "laptop",
+   "platform": "pdd",
+   "shop": "拼多多旗舰店",
+   "price": 6754,
+   "url": "",
+   "source": "feed",
+   "is_reference": 1
+  }
+ ],
+ "note": "Computer Guide 云端参考价；平台实时价需接入官方联盟 API / 聚合服务。"
+}
