@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-05 11:57:37",
+ "updated_at": "2026-12-05 13:06:16",
  "schema": 1,
- "catalog_version": 7,
+ "catalog_version": 8,
  "parts": [
   {
    "id": "case-budget-matx",
@@ -2129,7 +2129,8 @@
      "插槽",
      "LGA1700"
     ]
-   ]
+   ],
+   "perf": 6000
   },
   {
    "id": "cpu-r5-5600",
@@ -2199,7 +2200,8 @@
      "插槽",
      "AM4"
     ]
-   ]
+   ],
+   "perf": 9000
   },
   {
    "id": "cpu-i5-12400f",
@@ -2269,7 +2271,8 @@
      "插槽",
      "LGA1700"
     ]
-   ]
+   ],
+   "perf": 10000
   },
   {
    "id": "cpu-r5-7500f",
@@ -2339,7 +2342,8 @@
      "插槽",
      "AM5"
     ]
-   ]
+   ],
+   "perf": 14000
   },
   {
    "id": "cpu-i5-13400f",
@@ -2552,7 +2556,8 @@
      "插槽",
      "AM4"
     ]
-   ]
+   ],
+   "perf": 15000
   },
   {
    "id": "cpu-i5-14400f",
@@ -2622,7 +2627,8 @@
      "插槽",
      "LGA1700"
     ]
-   ]
+   ],
+   "perf": 12000
   },
   {
    "id": "cpu-r5-7600",
@@ -2832,7 +2838,8 @@
      "插槽",
      "AM5"
     ]
-   ]
+   ],
+   "perf": 16000
   },
   {
    "id": "cpu-i5-14600kf",
@@ -2972,7 +2979,8 @@
      "插槽",
      "AM5"
     ]
-   ]
+   ],
+   "perf": 18000
   },
   {
    "id": "cpu-r7-9700x",
@@ -3042,7 +3050,8 @@
      "插槽",
      "AM5"
     ]
-   ]
+   ],
+   "perf": 20000
   },
   {
    "id": "cpu-i7-13700kf",
@@ -3182,7 +3191,8 @@
      "插槽",
      "LGA1851"
     ]
-   ]
+   ],
+   "perf": 20000
   },
   {
    "id": "cpu-i7-14700kf",
@@ -3322,7 +3332,8 @@
      "插槽",
      "AM5"
     ]
-   ]
+   ],
+   "perf": 23000
   },
   {
    "id": "cpu-i7-14700k",
@@ -3392,7 +3403,8 @@
      "插槽",
      "LGA1700"
     ]
-   ]
+   ],
+   "perf": 22000
   },
   {
    "id": "cpu-r7-7900x",
@@ -3535,7 +3547,8 @@
    ],
    "zol_id": "2110067",
    "zol_url": "https://detail.zol.com.cn/cpu/index2110067.shtml",
-   "zol_name": "Intel 酷睿 Ultra 7 265K"
+   "zol_name": "Intel 酷睿 Ultra 7 265K",
+   "perf": 27000
   },
   {
    "id": "cpu-i9-14900k",
@@ -3605,7 +3618,8 @@
      "插槽",
      "LGA1700"
     ]
-   ]
+   ],
+   "perf": 26000
   },
   {
    "id": "cpu-r9-7950x3d",
@@ -3675,7 +3689,8 @@
      "插槽",
      "AM5"
     ]
-   ]
+   ],
+   "perf": 28000
   },
   {
    "id": "cpu-ultra9-285k",
@@ -3748,7 +3763,8 @@
    ],
    "zol_id": "2110066",
    "zol_url": "https://detail.zol.com.cn/cpu/index2110066.shtml",
-   "zol_name": "Intel 酷睿 Ultra 9 285K"
+   "zol_name": "Intel 酷睿 Ultra 9 285K",
+   "perf": 30000
   },
   {
    "id": "cpu-r9-9950x",
@@ -3818,7 +3834,8 @@
      "插槽",
      "AM5"
     ]
-   ]
+   ],
+   "perf": 29000
   },
   {
    "id": "fan-dc-fk120",
@@ -5011,7 +5028,8 @@
      "输出",
      "3×DP 1.4a + 1×HDMI 2.1"
     ]
-   ]
+   ],
+   "perf": 120
   },
   {
    "id": "gpu-rtx4060",
@@ -5291,7 +5309,8 @@
      "输出",
      "3×DP 1.4a + 1×HDMI 2.1"
     ]
-   ]
+   ],
+   "perf": 150
   },
   {
    "id": "gpu-rtx3080",
@@ -5711,7 +5730,8 @@
      "输出",
      "3×DP 1.4a + 1×HDMI 2.1"
     ]
-   ]
+   ],
+   "perf": 220
   },
   {
    "id": "gpu-rtx4070tis",
@@ -5851,7 +5871,8 @@
      "输出",
      "3×DP 1.4a + 1×HDMI 2.1"
     ]
-   ]
+   ],
+   "perf": 250
   },
   {
    "id": "gpu-rtx4080",
@@ -11432,6 +11453,1404 @@
      "5 年质保"
     ]
    ]
+  },
+  {
+   "id": "tier-cpu-9950x3d",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 9 9950X3D",
+   "name": "锐龙 9 9950X3D",
+   "price_ref": 0,
+   "socket": "AM5",
+   "tdp": 170,
+   "memory_type": "DDR5-5600",
+   "pcie": "PCIe 5.0",
+   "perf": 30000,
+   "specs": [
+    [
+     "核心 / 线程",
+     "16C / 32T"
+    ],
+    [
+     "插槽",
+     "AM5"
+    ],
+    [
+     "默认 TDP",
+     "170 W"
+    ],
+    [
+     "内存",
+     "DDR5-5600"
+    ],
+    [
+     "性能参考",
+     "30000 分"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "2026 桌面 CPU 天梯顶端"
+  },
+  {
+   "id": "tier-cpu-9800x3d",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 7 9800X3D",
+   "name": "锐龙 7 9800X3D",
+   "price_ref": 0,
+   "socket": "AM5",
+   "tdp": 120,
+   "memory_type": "DDR5-5600",
+   "pcie": "PCIe 5.0",
+   "perf": 25000,
+   "specs": [
+    [
+     "核心 / 线程",
+     "8C / 16T"
+    ],
+    [
+     "插槽",
+     "AM5"
+    ],
+    [
+     "默认 TDP",
+     "120 W"
+    ],
+    [
+     "内存",
+     "DDR5-5600"
+    ],
+    [
+     "性能参考",
+     "25000 分"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "游戏神 U"
+  },
+  {
+   "id": "tier-cpu-7900x",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 9 7900X",
+   "name": "锐龙 9 7900X",
+   "price_ref": 0,
+   "socket": "AM5",
+   "tdp": 170,
+   "memory_type": "DDR5-5200",
+   "pcie": "PCIe 5.0",
+   "perf": 25000,
+   "specs": [
+    [
+     "核心 / 线程",
+     "12C / 24T"
+    ],
+    [
+     "插槽",
+     "AM5"
+    ],
+    [
+     "默认 TDP",
+     "170 W"
+    ],
+    [
+     "内存",
+     "DDR5-5200"
+    ],
+    [
+     "性能参考",
+     "25000 分"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "12 核"
+  },
+  {
+   "id": "tier-cpu-225",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core Ultra 5 225",
+   "name": "酷睿 Ultra 5 225",
+   "price_ref": 0,
+   "socket": "LGA1851",
+   "tdp": 65,
+   "memory_type": "DDR5-6400",
+   "pcie": "PCIe 5.0",
+   "perf": 15000,
+   "specs": [
+    [
+     "核心 / 线程",
+     "10C / 10T"
+    ],
+    [
+     "插槽",
+     "LGA1851"
+    ],
+    [
+     "默认 TDP",
+     "65 W"
+    ],
+    [
+     "内存",
+     "DDR5-6400"
+    ],
+    [
+     "性能参考",
+     "15000 分"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "Arrow Lake 入门"
+  },
+  {
+   "id": "tier-cpu-14900ks",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core i9-14900KS",
+   "name": "酷睿 i9-14900KS",
+   "price_ref": 0,
+   "socket": "LGA1700",
+   "tdp": 150,
+   "memory_type": "DDR4/DDR5",
+   "pcie": "PCIe 5.0",
+   "perf": 27000,
+   "specs": [
+    [
+     "核心 / 线程",
+     "24C / 32T"
+    ],
+    [
+     "插槽",
+     "LGA1700"
+    ],
+    [
+     "默认 TDP",
+     "150 W"
+    ],
+    [
+     "内存",
+     "DDR4/DDR5"
+    ],
+    [
+     "性能参考",
+     "27000 分"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "14 代 KS"
+  },
+  {
+   "id": "tier-cpu-14600k",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core i5-14600K",
+   "name": "酷睿 i5-14600K",
+   "price_ref": 0,
+   "socket": "LGA1700",
+   "tdp": 125,
+   "memory_type": "DDR4/DDR5",
+   "pcie": "PCIe 5.0",
+   "perf": 18000,
+   "specs": [
+    [
+     "核心 / 线程",
+     "14C / 20T"
+    ],
+    [
+     "插槽",
+     "LGA1700"
+    ],
+    [
+     "默认 TDP",
+     "125 W"
+    ],
+    [
+     "内存",
+     "DDR4/DDR5"
+    ],
+    [
+     "性能参考",
+     "18000 分"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "14 代 i5"
+  },
+  {
+   "id": "tier-cpu-12900k",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core i9-12900K",
+   "name": "酷睿 i9-12900K",
+   "price_ref": 0,
+   "socket": "LGA1700",
+   "tdp": 125,
+   "memory_type": "DDR4/DDR5",
+   "pcie": "PCIe 5.0",
+   "perf": 19000,
+   "specs": [
+    [
+     "核心 / 线程",
+     "16C / 24T"
+    ],
+    [
+     "插槽",
+     "LGA1700"
+    ],
+    [
+     "默认 TDP",
+     "125 W"
+    ],
+    [
+     "内存",
+     "DDR4/DDR5"
+    ],
+    [
+     "性能参考",
+     "19000 分"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "12 代旗舰"
+  },
+  {
+   "id": "tier-cpu-12600k",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core i5-12600K",
+   "name": "酷睿 i5-12600K",
+   "price_ref": 0,
+   "socket": "LGA1700",
+   "tdp": 125,
+   "memory_type": "DDR4/DDR5",
+   "pcie": "PCIe 5.0",
+   "perf": 13000,
+   "specs": [
+    [
+     "核心 / 线程",
+     "10C / 16T"
+    ],
+    [
+     "插槽",
+     "LGA1700"
+    ],
+    [
+     "默认 TDP",
+     "125 W"
+    ],
+    [
+     "内存",
+     "DDR4/DDR5"
+    ],
+    [
+     "性能参考",
+     "13000 分"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "12 代 i5"
+  },
+  {
+   "id": "tier-cpu-13100",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core i3-13100",
+   "name": "酷睿 i3-13100",
+   "price_ref": 0,
+   "socket": "LGA1700",
+   "tdp": 60,
+   "memory_type": "DDR4/DDR5",
+   "pcie": "PCIe 5.0",
+   "perf": 7000,
+   "specs": [
+    [
+     "核心 / 线程",
+     "4C / 8T"
+    ],
+    [
+     "插槽",
+     "LGA1700"
+    ],
+    [
+     "默认 TDP",
+     "60 W"
+    ],
+    [
+     "内存",
+     "DDR4/DDR5"
+    ],
+    [
+     "性能参考",
+     "7000 分"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "入门 i3"
+  },
+  {
+   "id": "tier-gpu-5090",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "RTX 5090",
+   "name": "RTX 5090",
+   "price_ref": 0,
+   "tdp": 575,
+   "recommended_psu": 0,
+   "length_mm": 0,
+   "perf": 300,
+   "specs": [
+    [
+     "GPU",
+     "RTX 5090"
+    ],
+    [
+     "显存",
+     "32GB GDDR7"
+    ],
+    [
+     "功耗",
+     "575 W"
+    ],
+    [
+     "性能参考",
+     "300（相对）"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "50 系旗舰"
+  },
+  {
+   "id": "tier-gpu-5080",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "RTX 5080",
+   "name": "RTX 5080",
+   "price_ref": 0,
+   "tdp": 360,
+   "recommended_psu": 0,
+   "length_mm": 0,
+   "perf": 250,
+   "specs": [
+    [
+     "GPU",
+     "RTX 5080"
+    ],
+    [
+     "显存",
+     "16GB GDDR7"
+    ],
+    [
+     "功耗",
+     "360 W"
+    ],
+    [
+     "性能参考",
+     "250（相对）"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "50 系高端"
+  },
+  {
+   "id": "tier-gpu-5070ti",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "RTX 5070 Ti",
+   "name": "RTX 5070 Ti",
+   "price_ref": 0,
+   "tdp": 300,
+   "recommended_psu": 0,
+   "length_mm": 0,
+   "perf": 220,
+   "specs": [
+    [
+     "GPU",
+     "RTX 5070 Ti"
+    ],
+    [
+     "显存",
+     "16GB GDDR7"
+    ],
+    [
+     "功耗",
+     "300 W"
+    ],
+    [
+     "性能参考",
+     "220（相对）"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "50 系高端"
+  },
+  {
+   "id": "tier-gpu-5070",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "RTX 5070",
+   "name": "RTX 5070",
+   "price_ref": 0,
+   "tdp": 250,
+   "recommended_psu": 0,
+   "length_mm": 0,
+   "perf": 190,
+   "specs": [
+    [
+     "GPU",
+     "RTX 5070"
+    ],
+    [
+     "显存",
+     "12GB GDDR7"
+    ],
+    [
+     "功耗",
+     "250 W"
+    ],
+    [
+     "性能参考",
+     "190（相对）"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "50 系主流"
+  },
+  {
+   "id": "tier-gpu-5060ti",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "RTX 5060 Ti",
+   "name": "RTX 5060 Ti",
+   "price_ref": 0,
+   "tdp": 180,
+   "recommended_psu": 0,
+   "length_mm": 0,
+   "perf": 160,
+   "specs": [
+    [
+     "GPU",
+     "RTX 5060 Ti"
+    ],
+    [
+     "显存",
+     "16GB GDDR7"
+    ],
+    [
+     "功耗",
+     "180 W"
+    ],
+    [
+     "性能参考",
+     "160（相对）"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "50 系主流"
+  },
+  {
+   "id": "tier-gpu-5060",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "RTX 5060",
+   "name": "RTX 5060",
+   "price_ref": 0,
+   "tdp": 145,
+   "recommended_psu": 0,
+   "length_mm": 0,
+   "perf": 140,
+   "specs": [
+    [
+     "GPU",
+     "RTX 5060"
+    ],
+    [
+     "显存",
+     "8GB GDDR7"
+    ],
+    [
+     "功耗",
+     "145 W"
+    ],
+    [
+     "性能参考",
+     "140（相对）"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "50 系入门"
+  },
+  {
+   "id": "tier-gpu-4090",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "RTX 4090",
+   "name": "RTX 4090",
+   "price_ref": 0,
+   "tdp": 450,
+   "recommended_psu": 0,
+   "length_mm": 0,
+   "perf": 280,
+   "specs": [
+    [
+     "GPU",
+     "RTX 4090"
+    ],
+    [
+     "显存",
+     "24GB GDDR6X"
+    ],
+    [
+     "功耗",
+     "450 W"
+    ],
+    [
+     "性能参考",
+     "280（相对）"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "40 系旗舰"
+  },
+  {
+   "id": "tier-gpu-4080s",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "RTX 4080 Super",
+   "name": "RTX 4080 Super",
+   "price_ref": 0,
+   "tdp": 320,
+   "recommended_psu": 0,
+   "length_mm": 0,
+   "perf": 240,
+   "specs": [
+    [
+     "GPU",
+     "RTX 4080S"
+    ],
+    [
+     "显存",
+     "16GB GDDR6X"
+    ],
+    [
+     "功耗",
+     "320 W"
+    ],
+    [
+     "性能参考",
+     "240（相对）"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "40 系高端"
+  },
+  {
+   "id": "tier-gpu-4070tis",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "RTX 4070 Ti Super",
+   "name": "RTX 4070 Ti Super",
+   "price_ref": 0,
+   "tdp": 285,
+   "recommended_psu": 0,
+   "length_mm": 0,
+   "perf": 210,
+   "specs": [
+    [
+     "GPU",
+     "RTX 4070TiS"
+    ],
+    [
+     "显存",
+     "16GB GDDR6X"
+    ],
+    [
+     "功耗",
+     "285 W"
+    ],
+    [
+     "性能参考",
+     "210（相对）"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "40 系高端"
+  },
+  {
+   "id": "tier-gpu-4070s",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "RTX 4070 Super",
+   "name": "RTX 4070 Super",
+   "price_ref": 0,
+   "tdp": 220,
+   "recommended_psu": 0,
+   "length_mm": 0,
+   "perf": 180,
+   "specs": [
+    [
+     "GPU",
+     "RTX 4070S"
+    ],
+    [
+     "显存",
+     "12GB GDDR6X"
+    ],
+    [
+     "功耗",
+     "220 W"
+    ],
+    [
+     "性能参考",
+     "180（相对）"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "40 系主流"
+  },
+  {
+   "id": "tier-gpu-4070",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "RTX 4070",
+   "name": "RTX 4070",
+   "price_ref": 0,
+   "tdp": 200,
+   "recommended_psu": 0,
+   "length_mm": 0,
+   "perf": 160,
+   "specs": [
+    [
+     "GPU",
+     "RTX 4070"
+    ],
+    [
+     "显存",
+     "12GB GDDR6X"
+    ],
+    [
+     "功耗",
+     "200 W"
+    ],
+    [
+     "性能参考",
+     "160（相对）"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "40 系主流"
+  },
+  {
+   "id": "tier-gpu-4060ti",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "RTX 4060 Ti",
+   "name": "RTX 4060 Ti",
+   "price_ref": 0,
+   "tdp": 160,
+   "recommended_psu": 0,
+   "length_mm": 0,
+   "perf": 130,
+   "specs": [
+    [
+     "GPU",
+     "RTX 4060Ti"
+    ],
+    [
+     "显存",
+     "8GB GDDR6"
+    ],
+    [
+     "功耗",
+     "160 W"
+    ],
+    [
+     "性能参考",
+     "130（相对）"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "40 系入门"
+  },
+  {
+   "id": "tier-gpu-4060",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "RTX 4060",
+   "name": "RTX 4060",
+   "price_ref": 0,
+   "tdp": 115,
+   "recommended_psu": 0,
+   "length_mm": 0,
+   "perf": 110,
+   "specs": [
+    [
+     "GPU",
+     "RTX 4060"
+    ],
+    [
+     "显存",
+     "8GB GDDR6"
+    ],
+    [
+     "功耗",
+     "115 W"
+    ],
+    [
+     "性能参考",
+     "110（相对）"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "40 系入门"
+  },
+  {
+   "id": "tier-gpu-3090",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "RTX 3090",
+   "name": "RTX 3090",
+   "price_ref": 0,
+   "tdp": 350,
+   "recommended_psu": 0,
+   "length_mm": 0,
+   "perf": 200,
+   "specs": [
+    [
+     "GPU",
+     "RTX 3090"
+    ],
+    [
+     "显存",
+     "24GB GDDR6X"
+    ],
+    [
+     "功耗",
+     "350 W"
+    ],
+    [
+     "性能参考",
+     "200（相对）"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "30 系旗舰"
+  },
+  {
+   "id": "tier-gpu-3080",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "RTX 3080",
+   "name": "RTX 3080",
+   "price_ref": 0,
+   "tdp": 320,
+   "recommended_psu": 0,
+   "length_mm": 0,
+   "perf": 180,
+   "specs": [
+    [
+     "GPU",
+     "RTX 3080"
+    ],
+    [
+     "显存",
+     "10GB GDDR6X"
+    ],
+    [
+     "功耗",
+     "320 W"
+    ],
+    [
+     "性能参考",
+     "180（相对）"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "30 系高端"
+  },
+  {
+   "id": "tier-gpu-3070",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "RTX 3070",
+   "name": "RTX 3070",
+   "price_ref": 0,
+   "tdp": 220,
+   "recommended_psu": 0,
+   "length_mm": 0,
+   "perf": 150,
+   "specs": [
+    [
+     "GPU",
+     "RTX 3070"
+    ],
+    [
+     "显存",
+     "8GB GDDR6"
+    ],
+    [
+     "功耗",
+     "220 W"
+    ],
+    [
+     "性能参考",
+     "150（相对）"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "30 系主流"
+  },
+  {
+   "id": "tier-gpu-3060",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "RTX 3060",
+   "name": "RTX 3060",
+   "price_ref": 0,
+   "tdp": 170,
+   "recommended_psu": 0,
+   "length_mm": 0,
+   "perf": 110,
+   "specs": [
+    [
+     "GPU",
+     "RTX 3060"
+    ],
+    [
+     "显存",
+     "12GB GDDR6"
+    ],
+    [
+     "功耗",
+     "170 W"
+    ],
+    [
+     "性能参考",
+     "110（相对）"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "30 系入门"
+  },
+  {
+   "id": "tier-gpu-9070xt",
+   "category": "gpu",
+   "brand": "AMD",
+   "model": "RX 9070 XT",
+   "name": "RX 9070 XT",
+   "price_ref": 0,
+   "tdp": 304,
+   "recommended_psu": 0,
+   "length_mm": 0,
+   "perf": 230,
+   "specs": [
+    [
+     "GPU",
+     "RX 9070 XT"
+    ],
+    [
+     "显存",
+     "16GB GDDR6"
+    ],
+    [
+     "功耗",
+     "304 W"
+    ],
+    [
+     "性能参考",
+     "230（相对）"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "RDNA4 高端"
+  },
+  {
+   "id": "tier-gpu-9070",
+   "category": "gpu",
+   "brand": "AMD",
+   "model": "RX 9070",
+   "name": "RX 9070",
+   "price_ref": 0,
+   "tdp": 220,
+   "recommended_psu": 0,
+   "length_mm": 0,
+   "perf": 200,
+   "specs": [
+    [
+     "GPU",
+     "RX 9070"
+    ],
+    [
+     "显存",
+     "16GB GDDR6"
+    ],
+    [
+     "功耗",
+     "220 W"
+    ],
+    [
+     "性能参考",
+     "200（相对）"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "RDNA4 主流"
+  },
+  {
+   "id": "tier-gpu-7800xt",
+   "category": "gpu",
+   "brand": "AMD",
+   "model": "RX 7800 XT",
+   "name": "RX 7800 XT",
+   "price_ref": 0,
+   "tdp": 263,
+   "recommended_psu": 0,
+   "length_mm": 0,
+   "perf": 180,
+   "specs": [
+    [
+     "GPU",
+     "RX 7800 XT"
+    ],
+    [
+     "显存",
+     "16GB GDDR6"
+    ],
+    [
+     "功耗",
+     "263 W"
+    ],
+    [
+     "性能参考",
+     "180（相对）"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "RDNA3 主流"
+  },
+  {
+   "id": "tier-gpu-7600",
+   "category": "gpu",
+   "brand": "AMD",
+   "model": "RX 7600",
+   "name": "RX 7600",
+   "price_ref": 0,
+   "tdp": 165,
+   "recommended_psu": 0,
+   "length_mm": 0,
+   "perf": 110,
+   "specs": [
+    [
+     "GPU",
+     "RX 7600"
+    ],
+    [
+     "显存",
+     "8GB GDDR6"
+    ],
+    [
+     "功耗",
+     "165 W"
+    ],
+    [
+     "性能参考",
+     "110（相对）"
+    ],
+    [
+     "数据来源",
+     "天梯图整理（无独立报价）"
+    ]
+   ],
+   "desc": "RDNA3 入门"
+  },
+  {
+   "id": "def-cpu",
+   "category": "cpu",
+   "brand": "",
+   "model": "默认",
+   "name": "默认 CPU（仅参数）",
+   "price_ref": 0,
+   "perf": 0,
+   "specs": [
+    [
+     "核心 / 线程",
+     "6C / 12T"
+    ],
+    [
+     "插槽",
+     "AM5"
+    ],
+    [
+     "TDP",
+     "65 W"
+    ],
+    [
+     "内存",
+     "DDR5"
+    ],
+    [
+     "说明",
+     "无品牌/价格，仅用于占位"
+    ]
+   ],
+   "desc": "仅参数配置，无品牌与价格",
+   "socket": "AM5",
+   "tdp": 65,
+   "memory_type": "DDR5",
+   "pcie": "PCIe 5.0"
+  },
+  {
+   "id": "def-mb",
+   "category": "mb",
+   "brand": "",
+   "model": "默认",
+   "name": "默认主板（仅参数）",
+   "price_ref": 0,
+   "perf": 0,
+   "specs": [
+    [
+     "插槽",
+     "AM5"
+    ],
+    [
+     "版型",
+     "mATX"
+    ],
+    [
+     "内存",
+     "DDR5 ×4"
+    ],
+    [
+     "M.2",
+     "2 个"
+    ],
+    [
+     "说明",
+     "无品牌/价格，仅用于占位"
+    ]
+   ],
+   "desc": "仅参数配置，无品牌与价格",
+   "socket": "AM5",
+   "chipset": "B650",
+   "form_factor": "mATX",
+   "memory_type": "DDR5",
+   "memory_slots": 4,
+   "max_memory_gb": 128,
+   "max_memory_speed": 6000,
+   "m2_slots": 2,
+   "sata_ports": 4
+  },
+  {
+   "id": "def-gpu",
+   "category": "gpu",
+   "brand": "",
+   "model": "默认",
+   "name": "默认显卡（仅参数）",
+   "price_ref": 0,
+   "perf": 0,
+   "specs": [
+    [
+     "显存",
+     "12 GB"
+    ],
+    [
+     "功耗",
+     "200 W"
+    ],
+    [
+     "长度",
+     "300 mm"
+    ],
+    [
+     "推荐电源",
+     "650 W"
+    ],
+    [
+     "说明",
+     "无品牌/价格，仅用于占位"
+    ]
+   ],
+   "desc": "仅参数配置，无品牌与价格",
+   "tdp": 200,
+   "recommended_psu": 650,
+   "length_mm": 300
+  },
+  {
+   "id": "def-ram",
+   "category": "ram",
+   "brand": "",
+   "model": "默认",
+   "name": "默认内存（仅参数）",
+   "price_ref": 0,
+   "perf": 0,
+   "specs": [
+    [
+     "类型",
+     "DDR5"
+    ],
+    [
+     "容量",
+     "32 GB"
+    ],
+    [
+     "频率",
+     "6000 MT/s"
+    ],
+    [
+     "说明",
+     "无品牌/价格，仅用于占位"
+    ]
+   ],
+   "desc": "仅参数配置，无品牌与价格",
+   "memory_type": "DDR5",
+   "capacity_gb": 32,
+   "speed_mhz": 6000,
+   "height_mm": 34
+  },
+  {
+   "id": "def-ssd",
+   "category": "ssd",
+   "brand": "",
+   "model": "默认",
+   "name": "默认硬盘（仅参数）",
+   "price_ref": 0,
+   "perf": 0,
+   "specs": [
+    [
+     "容量",
+     "1000 GB"
+    ],
+    [
+     "接口",
+     "M.2 NVMe PCIe 4.0"
+    ],
+    [
+     "形态",
+     "M.2 2280"
+    ],
+    [
+     "说明",
+     "无品牌/价格，仅用于占位"
+    ]
+   ],
+   "desc": "仅参数配置，无品牌与价格",
+   "capacity_gb": 1000,
+   "interface": "M.2 NVMe PCIe 4.0"
+  },
+  {
+   "id": "def-psu",
+   "category": "psu",
+   "brand": "",
+   "model": "默认",
+   "name": "默认电源（仅参数）",
+   "price_ref": 0,
+   "perf": 0,
+   "specs": [
+    [
+     "额定功率",
+     "650 W"
+    ],
+    [
+     "能效",
+     "金牌"
+    ],
+    [
+     "规格",
+     "ATX"
+    ],
+    [
+     "说明",
+     "无品牌/价格，仅用于占位"
+    ]
+   ],
+   "desc": "仅参数配置，无品牌与价格",
+   "wattage": 650,
+   "form_factor": "ATX",
+   "length_mm": 140
+  },
+  {
+   "id": "def-cooler",
+   "category": "cooler",
+   "brand": "",
+   "model": "默认",
+   "name": "默认散热器（仅参数）",
+   "price_ref": 0,
+   "perf": 0,
+   "specs": [
+    [
+     "类型",
+     "单塔风冷"
+    ],
+    [
+     "高度",
+     "160 mm"
+    ],
+    [
+     "解热",
+     "180 W"
+    ],
+    [
+     "插槽",
+     "AM5 / LGA1700"
+    ],
+    [
+     "说明",
+     "无品牌/价格，仅用于占位"
+    ]
+   ],
+   "desc": "仅参数配置，无品牌与价格",
+   "height_mm": 160,
+   "radiator_mm": 0,
+   "tdp": 180,
+   "supported_sockets": "AM5,LGA1700,LGA1851"
+  },
+  {
+   "id": "def-case",
+   "category": "case",
+   "brand": "",
+   "model": "默认",
+   "name": "默认机箱（仅参数）",
+   "price_ref": 0,
+   "perf": 0,
+   "specs": [
+    [
+     "主板",
+     "mATX,ITX"
+    ],
+    [
+     "显卡限长",
+     "330 mm"
+    ],
+    [
+     "散热限高",
+     "160 mm"
+    ],
+    [
+     "电源",
+     "ATX"
+    ],
+    [
+     "说明",
+     "无品牌/价格，仅用于占位"
+    ]
+   ],
+   "desc": "仅参数配置，无品牌与价格",
+   "form_factor": "mATX,ITX",
+   "max_gpu_length": 330,
+   "max_cooler_height": 160,
+   "psu_form_factor": "ATX",
+   "fan_size": "120mm"
+  },
+  {
+   "id": "def-fan",
+   "category": "fan",
+   "brand": "",
+   "model": "默认",
+   "name": "默认风扇（仅参数）",
+   "price_ref": 0,
+   "perf": 0,
+   "specs": [
+    [
+     "尺寸",
+     "120 mm"
+    ],
+    [
+     "接口",
+     "4pin PWM"
+    ],
+    [
+     "说明",
+     "无品牌/价格，仅用于占位"
+    ]
+   ],
+   "desc": "仅参数配置，无品牌与价格",
+   "fan_size": "120"
   }
  ],
  "laptops": [
@@ -14652,6 +16071,771 @@
    "zol_id": "1412659",
    "zol_url": "https://detail.zol.com.cn/notebook/index1412659.shtml",
    "zol_name": "ThinkBook 16+(21CY0001CD)"
+  },
+  {
+   "id": "lap-rog-strix9-5090",
+   "kind": "laptop",
+   "brand": "ROG",
+   "model": "枪神9 Plus 超竞版",
+   "name": "ROG 枪神9 Plus 超竞版",
+   "price_ref": 24999,
+   "cpu": "Ultra 9 275HX",
+   "gpu": "RTX 5090 24G",
+   "ram_gb": 32,
+   "storage_gb": 1000,
+   "screen": "18 英寸 2.5K 240Hz",
+   "weight_kg": 3.1,
+   "battery_wh": 90,
+   "tags": "游戏本,RTX50,旗舰",
+   "specs": [
+    [
+     "处理器",
+     "Ultra 9 275HX"
+    ],
+    [
+     "显卡",
+     "RTX 5090 24G"
+    ],
+    [
+     "内存",
+     "32 GB"
+    ],
+    [
+     "硬盘",
+     "1000 GB"
+    ],
+    [
+     "屏幕",
+     "18 英寸 2.5K 240Hz"
+    ],
+    [
+     "重量",
+     "3.1 kg"
+    ],
+    [
+     "电池",
+     "90 Wh"
+    ],
+    [
+     "数据来源",
+     "天梯图/公开型号整理（参考价）"
+    ]
+   ],
+   "desc": "2025/2026 RTX 50 系游戏本"
+  },
+  {
+   "id": "lap-rog-strix9-5070ti",
+   "kind": "laptop",
+   "brand": "ROG",
+   "model": "枪神9 Plus",
+   "name": "ROG 枪神9 Plus",
+   "price_ref": 16999,
+   "cpu": "R9 9955HX",
+   "gpu": "RTX 5070 Ti 12G",
+   "ram_gb": 32,
+   "storage_gb": 1000,
+   "screen": "18 英寸 2.5K 240Hz",
+   "weight_kg": 3.0,
+   "battery_wh": 90,
+   "tags": "游戏本,RTX50",
+   "specs": [
+    [
+     "处理器",
+     "R9 9955HX"
+    ],
+    [
+     "显卡",
+     "RTX 5070 Ti 12G"
+    ],
+    [
+     "内存",
+     "32 GB"
+    ],
+    [
+     "硬盘",
+     "1000 GB"
+    ],
+    [
+     "屏幕",
+     "18 英寸 2.5K 240Hz"
+    ],
+    [
+     "重量",
+     "3.0 kg"
+    ],
+    [
+     "电池",
+     "90 Wh"
+    ],
+    [
+     "数据来源",
+     "天梯图/公开型号整理（参考价）"
+    ]
+   ],
+   "desc": "2025/2026 RTX 50 系游戏本"
+  },
+  {
+   "id": "lap-legion-y9000p-5060",
+   "kind": "laptop",
+   "brand": "联想",
+   "model": "拯救者 Y9000P 2026",
+   "name": "联想 拯救者 Y9000P 2026",
+   "price_ref": 9999,
+   "cpu": "i9-14900HX",
+   "gpu": "RTX 5060 8G",
+   "ram_gb": 32,
+   "storage_gb": 1000,
+   "screen": "16 英寸 2.5K 240Hz",
+   "weight_kg": 2.5,
+   "battery_wh": 80,
+   "tags": "游戏本,RTX50",
+   "specs": [
+    [
+     "处理器",
+     "i9-14900HX"
+    ],
+    [
+     "显卡",
+     "RTX 5060 8G"
+    ],
+    [
+     "内存",
+     "32 GB"
+    ],
+    [
+     "硬盘",
+     "1000 GB"
+    ],
+    [
+     "屏幕",
+     "16 英寸 2.5K 240Hz"
+    ],
+    [
+     "重量",
+     "2.5 kg"
+    ],
+    [
+     "电池",
+     "80 Wh"
+    ],
+    [
+     "数据来源",
+     "天梯图/公开型号整理（参考价）"
+    ]
+   ],
+   "desc": "2025/2026 RTX 50 系游戏本"
+  },
+  {
+   "id": "lap-legion-r9000p-5070",
+   "kind": "laptop",
+   "brand": "联想",
+   "model": "拯救者 R9000P 2025",
+   "name": "联想 拯救者 R9000P 2025",
+   "price_ref": 10999,
+   "cpu": "R9 8945HX",
+   "gpu": "RTX 5070 8G",
+   "ram_gb": 32,
+   "storage_gb": 1000,
+   "screen": "16 英寸 2.5K 240Hz",
+   "weight_kg": 2.5,
+   "battery_wh": 80,
+   "tags": "游戏本,RTX50",
+   "specs": [
+    [
+     "处理器",
+     "R9 8945HX"
+    ],
+    [
+     "显卡",
+     "RTX 5070 8G"
+    ],
+    [
+     "内存",
+     "32 GB"
+    ],
+    [
+     "硬盘",
+     "1000 GB"
+    ],
+    [
+     "屏幕",
+     "16 英寸 2.5K 240Hz"
+    ],
+    [
+     "重量",
+     "2.5 kg"
+    ],
+    [
+     "电池",
+     "80 Wh"
+    ],
+    [
+     "数据来源",
+     "天梯图/公开型号整理（参考价）"
+    ]
+   ],
+   "desc": "2025/2026 RTX 50 系游戏本"
+  },
+  {
+   "id": "lap-legion-y7000p-5060",
+   "kind": "laptop",
+   "brand": "联想",
+   "model": "拯救者 Y7000P 2026",
+   "name": "联想 拯救者 Y7000P 2026",
+   "price_ref": 8499,
+   "cpu": "i7-14650HX",
+   "gpu": "RTX 5060 8G",
+   "ram_gb": 16,
+   "storage_gb": 1000,
+   "screen": "16 英寸 2.5K 165Hz",
+   "weight_kg": 2.4,
+   "battery_wh": 80,
+   "tags": "游戏本,RTX50",
+   "specs": [
+    [
+     "处理器",
+     "i7-14650HX"
+    ],
+    [
+     "显卡",
+     "RTX 5060 8G"
+    ],
+    [
+     "内存",
+     "16 GB"
+    ],
+    [
+     "硬盘",
+     "1000 GB"
+    ],
+    [
+     "屏幕",
+     "16 英寸 2.5K 165Hz"
+    ],
+    [
+     "重量",
+     "2.4 kg"
+    ],
+    [
+     "电池",
+     "80 Wh"
+    ],
+    [
+     "数据来源",
+     "天梯图/公开型号整理（参考价）"
+    ]
+   ],
+   "desc": "2025/2026 RTX 50 系游戏本"
+  },
+  {
+   "id": "lap-msi-titan18-5090",
+   "kind": "laptop",
+   "brand": "微星",
+   "model": "泰坦18 HX",
+   "name": "微星 泰坦18 HX",
+   "price_ref": 29999,
+   "cpu": "Ultra 9 285HX",
+   "gpu": "RTX 5090 24G",
+   "ram_gb": 64,
+   "storage_gb": 2000,
+   "screen": "18 英寸 4K 120Hz",
+   "weight_kg": 3.6,
+   "battery_wh": 99,
+   "tags": "游戏本,RTX50,旗舰",
+   "specs": [
+    [
+     "处理器",
+     "Ultra 9 285HX"
+    ],
+    [
+     "显卡",
+     "RTX 5090 24G"
+    ],
+    [
+     "内存",
+     "64 GB"
+    ],
+    [
+     "硬盘",
+     "2000 GB"
+    ],
+    [
+     "屏幕",
+     "18 英寸 4K 120Hz"
+    ],
+    [
+     "重量",
+     "3.6 kg"
+    ],
+    [
+     "电池",
+     "99 Wh"
+    ],
+    [
+     "数据来源",
+     "天梯图/公开型号整理（参考价）"
+    ]
+   ],
+   "desc": "2025/2026 RTX 50 系游戏本"
+  },
+  {
+   "id": "lap-msi-shenying16-5070ti",
+   "kind": "laptop",
+   "brand": "微星",
+   "model": "神影16 2025",
+   "name": "微星 神影16 2025",
+   "price_ref": 14999,
+   "cpu": "Ultra 9 275HX",
+   "gpu": "RTX 5070 Ti 12G",
+   "ram_gb": 32,
+   "storage_gb": 1000,
+   "screen": "16 英寸 2.5K 240Hz",
+   "weight_kg": 2.6,
+   "battery_wh": 90,
+   "tags": "游戏本,RTX50",
+   "specs": [
+    [
+     "处理器",
+     "Ultra 9 275HX"
+    ],
+    [
+     "显卡",
+     "RTX 5070 Ti 12G"
+    ],
+    [
+     "内存",
+     "32 GB"
+    ],
+    [
+     "硬盘",
+     "1000 GB"
+    ],
+    [
+     "屏幕",
+     "16 英寸 2.5K 240Hz"
+    ],
+    [
+     "重量",
+     "2.6 kg"
+    ],
+    [
+     "电池",
+     "90 Wh"
+    ],
+    [
+     "数据来源",
+     "天梯图/公开型号整理（参考价）"
+    ]
+   ],
+   "desc": "2025/2026 RTX 50 系游戏本"
+  },
+  {
+   "id": "lap-asus-tuf6-5060",
+   "kind": "laptop",
+   "brand": "华硕",
+   "model": "天选6 Pro",
+   "name": "华硕 天选6 Pro",
+   "price_ref": 7999,
+   "cpu": "R9 8940HX",
+   "gpu": "RTX 5060 8G",
+   "ram_gb": 16,
+   "storage_gb": 1000,
+   "screen": "16 英寸 2.5K 165Hz",
+   "weight_kg": 2.3,
+   "battery_wh": 90,
+   "tags": "游戏本,RTX50",
+   "specs": [
+    [
+     "处理器",
+     "R9 8940HX"
+    ],
+    [
+     "显卡",
+     "RTX 5060 8G"
+    ],
+    [
+     "内存",
+     "16 GB"
+    ],
+    [
+     "硬盘",
+     "1000 GB"
+    ],
+    [
+     "屏幕",
+     "16 英寸 2.5K 165Hz"
+    ],
+    [
+     "重量",
+     "2.3 kg"
+    ],
+    [
+     "电池",
+     "90 Wh"
+    ],
+    [
+     "数据来源",
+     "天梯图/公开型号整理（参考价）"
+    ]
+   ],
+   "desc": "2025/2026 RTX 50 系游戏本"
+  },
+  {
+   "id": "lap-rog-zephyrus16-5070",
+   "kind": "laptop",
+   "brand": "ROG",
+   "model": "幻16 Air 2025",
+   "name": "ROG 幻16 Air 2025",
+   "price_ref": 15999,
+   "cpu": "Ultra 9 285H",
+   "gpu": "RTX 5070 8G",
+   "ram_gb": 32,
+   "storage_gb": 1000,
+   "screen": "16 英寸 2.8K OLED 120Hz",
+   "weight_kg": 1.85,
+   "battery_wh": 90,
+   "tags": "全能本,RTX50",
+   "specs": [
+    [
+     "处理器",
+     "Ultra 9 285H"
+    ],
+    [
+     "显卡",
+     "RTX 5070 8G"
+    ],
+    [
+     "内存",
+     "32 GB"
+    ],
+    [
+     "硬盘",
+     "1000 GB"
+    ],
+    [
+     "屏幕",
+     "16 英寸 2.8K OLED 120Hz"
+    ],
+    [
+     "重量",
+     "1.85 kg"
+    ],
+    [
+     "电池",
+     "90 Wh"
+    ],
+    [
+     "数据来源",
+     "天梯图/公开型号整理（参考价）"
+    ]
+   ],
+   "desc": "2025/2026 RTX 50 系游戏本"
+  },
+  {
+   "id": "lap-acer-predator-5070",
+   "kind": "laptop",
+   "brand": "宏碁",
+   "model": "掠夺者擎 Neo 2025",
+   "name": "宏碁 掠夺者擎 Neo 2025",
+   "price_ref": 11999,
+   "cpu": "i9-14900HX",
+   "gpu": "RTX 5070 8G",
+   "ram_gb": 32,
+   "storage_gb": 1000,
+   "screen": "16 英寸 2.5K 240Hz",
+   "weight_kg": 2.6,
+   "battery_wh": 90,
+   "tags": "游戏本,RTX50",
+   "specs": [
+    [
+     "处理器",
+     "i9-14900HX"
+    ],
+    [
+     "显卡",
+     "RTX 5070 8G"
+    ],
+    [
+     "内存",
+     "32 GB"
+    ],
+    [
+     "硬盘",
+     "1000 GB"
+    ],
+    [
+     "屏幕",
+     "16 英寸 2.5K 240Hz"
+    ],
+    [
+     "重量",
+     "2.6 kg"
+    ],
+    [
+     "电池",
+     "90 Wh"
+    ],
+    [
+     "数据来源",
+     "天梯图/公开型号整理（参考价）"
+    ]
+   ],
+   "desc": "2025/2026 RTX 50 系游戏本"
+  },
+  {
+   "id": "lap-hp-omen11-5070ti",
+   "kind": "laptop",
+   "brand": "惠普",
+   "model": "暗影精灵11",
+   "name": "惠普 暗影精灵11",
+   "price_ref": 13999,
+   "cpu": "i9-14900HX",
+   "gpu": "RTX 5070 Ti 12G",
+   "ram_gb": 32,
+   "storage_gb": 1000,
+   "screen": "16 英寸 2.5K 240Hz",
+   "weight_kg": 2.5,
+   "battery_wh": 83,
+   "tags": "游戏本,RTX50",
+   "specs": [
+    [
+     "处理器",
+     "i9-14900HX"
+    ],
+    [
+     "显卡",
+     "RTX 5070 Ti 12G"
+    ],
+    [
+     "内存",
+     "32 GB"
+    ],
+    [
+     "硬盘",
+     "1000 GB"
+    ],
+    [
+     "屏幕",
+     "16 英寸 2.5K 240Hz"
+    ],
+    [
+     "重量",
+     "2.5 kg"
+    ],
+    [
+     "电池",
+     "83 Wh"
+    ],
+    [
+     "数据来源",
+     "天梯图/公开型号整理（参考价）"
+    ]
+   ],
+   "desc": "2025/2026 RTX 50 系游戏本"
+  },
+  {
+   "id": "lap-alienware-m16-5080",
+   "kind": "laptop",
+   "brand": "戴尔",
+   "model": "Alienware m16 R2",
+   "name": "戴尔 Alienware m16 R2",
+   "price_ref": 21999,
+   "cpu": "Ultra 9 185H",
+   "gpu": "RTX 5080 16G",
+   "ram_gb": 32,
+   "storage_gb": 1000,
+   "screen": "16 英寸 2.5K 240Hz",
+   "weight_kg": 2.8,
+   "battery_wh": 90,
+   "tags": "游戏本,RTX50,旗舰",
+   "specs": [
+    [
+     "处理器",
+     "Ultra 9 185H"
+    ],
+    [
+     "显卡",
+     "RTX 5080 16G"
+    ],
+    [
+     "内存",
+     "32 GB"
+    ],
+    [
+     "硬盘",
+     "1000 GB"
+    ],
+    [
+     "屏幕",
+     "16 英寸 2.5K 240Hz"
+    ],
+    [
+     "重量",
+     "2.8 kg"
+    ],
+    [
+     "电池",
+     "90 Wh"
+    ],
+    [
+     "数据来源",
+     "天梯图/公开型号整理（参考价）"
+    ]
+   ],
+   "desc": "2025/2026 RTX 50 系游戏本"
+  },
+  {
+   "id": "lap-mechrevo-16pro-5070",
+   "kind": "laptop",
+   "brand": "机械革命",
+   "model": "蛟龙16 Pro 2025",
+   "name": "机械革命 蛟龙16 Pro 2025",
+   "price_ref": 9499,
+   "cpu": "R9 8945HX",
+   "gpu": "RTX 5070 8G",
+   "ram_gb": 32,
+   "storage_gb": 1000,
+   "screen": "16 英寸 2.5K 240Hz",
+   "weight_kg": 2.5,
+   "battery_wh": 80,
+   "tags": "游戏本,RTX50",
+   "specs": [
+    [
+     "处理器",
+     "R9 8945HX"
+    ],
+    [
+     "显卡",
+     "RTX 5070 8G"
+    ],
+    [
+     "内存",
+     "32 GB"
+    ],
+    [
+     "硬盘",
+     "1000 GB"
+    ],
+    [
+     "屏幕",
+     "16 英寸 2.5K 240Hz"
+    ],
+    [
+     "重量",
+     "2.5 kg"
+    ],
+    [
+     "电池",
+     "80 Wh"
+    ],
+    [
+     "数据来源",
+     "天梯图/公开型号整理（参考价）"
+    ]
+   ],
+   "desc": "2025/2026 RTX 50 系游戏本"
+  },
+  {
+   "id": "lap-thunderobot-5060",
+   "kind": "laptop",
+   "brand": "雷神",
+   "model": "猎刃16 2025",
+   "name": "雷神 猎刃16 2025",
+   "price_ref": 7499,
+   "cpu": "i9-14900HX",
+   "gpu": "RTX 5060 8G",
+   "ram_gb": 16,
+   "storage_gb": 1000,
+   "screen": "16 英寸 2.5K 165Hz",
+   "weight_kg": 2.4,
+   "battery_wh": 63,
+   "tags": "游戏本,RTX50",
+   "specs": [
+    [
+     "处理器",
+     "i9-14900HX"
+    ],
+    [
+     "显卡",
+     "RTX 5060 8G"
+    ],
+    [
+     "内存",
+     "16 GB"
+    ],
+    [
+     "硬盘",
+     "1000 GB"
+    ],
+    [
+     "屏幕",
+     "16 英寸 2.5K 165Hz"
+    ],
+    [
+     "重量",
+     "2.4 kg"
+    ],
+    [
+     "电池",
+     "63 Wh"
+    ],
+    [
+     "数据来源",
+     "天梯图/公开型号整理（参考价）"
+    ]
+   ],
+   "desc": "2025/2026 RTX 50 系游戏本"
+  },
+  {
+   "id": "lap-colorful-5060",
+   "kind": "laptop",
+   "brand": "七彩虹",
+   "model": "隐星P16 2025",
+   "name": "七彩虹 隐星P16 2025",
+   "price_ref": 6999,
+   "cpu": "i7-14650HX",
+   "gpu": "RTX 5060 8G",
+   "ram_gb": 16,
+   "storage_gb": 1000,
+   "screen": "16 英寸 2.5K 165Hz",
+   "weight_kg": 2.3,
+   "battery_wh": 54,
+   "tags": "游戏本,RTX50",
+   "specs": [
+    [
+     "处理器",
+     "i7-14650HX"
+    ],
+    [
+     "显卡",
+     "RTX 5060 8G"
+    ],
+    [
+     "内存",
+     "16 GB"
+    ],
+    [
+     "硬盘",
+     "1000 GB"
+    ],
+    [
+     "屏幕",
+     "16 英寸 2.5K 165Hz"
+    ],
+    [
+     "重量",
+     "2.3 kg"
+    ],
+    [
+     "电池",
+     "54 Wh"
+    ],
+    [
+     "数据来源",
+     "天梯图/公开型号整理（参考价）"
+    ]
+   ],
+   "desc": "2025/2026 RTX 50 系游戏本"
   }
  ],
  "prices": [
@@ -16706,13 +18890,499 @@
    "price": 4688,
    "url": "https://detail.zol.com.cn/notebook/index1412659.shtml",
    "is_reference": 1
+  },
+  {
+   "product_id": "tier-cpu-9950x3d",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%94%90%E9%BE%99%209%209950X3D",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-cpu-9800x3d",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%94%90%E9%BE%99%207%209800X3D",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-cpu-7900x",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%94%90%E9%BE%99%209%207900X",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-cpu-225",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%85%B7%E7%9D%BF%20Ultra%205%20225",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-cpu-14900ks",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%85%B7%E7%9D%BF%20i9-14900KS",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-cpu-14600k",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%85%B7%E7%9D%BF%20i5-14600K",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-cpu-12900k",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%85%B7%E7%9D%BF%20i9-12900K",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-cpu-12600k",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%85%B7%E7%9D%BF%20i5-12600K",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-cpu-13100",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%85%B7%E7%9D%BF%20i3-13100",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-5090",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%205090",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-5080",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%205080",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-5070ti",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%205070%20Ti",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-5070",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%205070",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-5060ti",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%205060%20Ti",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-5060",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%205060",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-4090",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%204090",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-4080s",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%204080%20Super",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-4070tis",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%204070%20Ti%20Super",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-4070s",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%204070%20Super",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-4070",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%204070",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-4060ti",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%204060%20Ti",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-4060",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%204060",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-3090",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%203090",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-3080",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%203080",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-3070",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%203070",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-3060",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%203060",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-9070xt",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RX%209070%20XT",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-9070",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RX%209070",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-7800xt",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RX%207800%20XT",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-7600",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RX%207600",
+   "is_reference": 1
+  },
+  {
+   "product_id": "def-cpu",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%BB%98%E8%AE%A4%20CPU%EF%BC%88%E4%BB%85%E5%8F%82%E6%95%B0%EF%BC%89",
+   "is_reference": 1
+  },
+  {
+   "product_id": "def-mb",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%BB%98%E8%AE%A4%E4%B8%BB%E6%9D%BF%EF%BC%88%E4%BB%85%E5%8F%82%E6%95%B0%EF%BC%89",
+   "is_reference": 1
+  },
+  {
+   "product_id": "def-gpu",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%BB%98%E8%AE%A4%E6%98%BE%E5%8D%A1%EF%BC%88%E4%BB%85%E5%8F%82%E6%95%B0%EF%BC%89",
+   "is_reference": 1
+  },
+  {
+   "product_id": "def-ram",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%BB%98%E8%AE%A4%E5%86%85%E5%AD%98%EF%BC%88%E4%BB%85%E5%8F%82%E6%95%B0%EF%BC%89",
+   "is_reference": 1
+  },
+  {
+   "product_id": "def-ssd",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%BB%98%E8%AE%A4%E7%A1%AC%E7%9B%98%EF%BC%88%E4%BB%85%E5%8F%82%E6%95%B0%EF%BC%89",
+   "is_reference": 1
+  },
+  {
+   "product_id": "def-psu",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%BB%98%E8%AE%A4%E7%94%B5%E6%BA%90%EF%BC%88%E4%BB%85%E5%8F%82%E6%95%B0%EF%BC%89",
+   "is_reference": 1
+  },
+  {
+   "product_id": "def-cooler",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%BB%98%E8%AE%A4%E6%95%A3%E7%83%AD%E5%99%A8%EF%BC%88%E4%BB%85%E5%8F%82%E6%95%B0%EF%BC%89",
+   "is_reference": 1
+  },
+  {
+   "product_id": "def-case",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%BB%98%E8%AE%A4%E6%9C%BA%E7%AE%B1%EF%BC%88%E4%BB%85%E5%8F%82%E6%95%B0%EF%BC%89",
+   "is_reference": 1
+  },
+  {
+   "product_id": "def-fan",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%BB%98%E8%AE%A4%E9%A3%8E%E6%89%87%EF%BC%88%E4%BB%85%E5%8F%82%E6%95%B0%EF%BC%89",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-rog-strix9-5090",
+   "kind": "laptop",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 24999,
+   "url": "https://search.zol.com.cn/s/all.php?kword=ROG%20%E6%9E%AA%E7%A5%9E9%20Plus%20%E8%B6%85%E7%AB%9E%E7%89%88",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-rog-strix9-5070ti",
+   "kind": "laptop",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 16999,
+   "url": "https://search.zol.com.cn/s/all.php?kword=ROG%20%E6%9E%AA%E7%A5%9E9%20Plus",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-legion-y9000p-5060",
+   "kind": "laptop",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 9999,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E8%81%94%E6%83%B3%20%E6%8B%AF%E6%95%91%E8%80%85%20Y9000P%202026",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-legion-r9000p-5070",
+   "kind": "laptop",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 10999,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E8%81%94%E6%83%B3%20%E6%8B%AF%E6%95%91%E8%80%85%20R9000P%202025",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-legion-y7000p-5060",
+   "kind": "laptop",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 8499,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E8%81%94%E6%83%B3%20%E6%8B%AF%E6%95%91%E8%80%85%20Y7000P%202026",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-msi-titan18-5090",
+   "kind": "laptop",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 29999,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E5%BE%AE%E6%98%9F%20%E6%B3%B0%E5%9D%A618%20HX",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-msi-shenying16-5070ti",
+   "kind": "laptop",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 14999,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E5%BE%AE%E6%98%9F%20%E7%A5%9E%E5%BD%B116%202025",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-asus-tuf6-5060",
+   "kind": "laptop",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 7999,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E5%8D%8E%E7%A1%95%20%E5%A4%A9%E9%80%896%20Pro",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-rog-zephyrus16-5070",
+   "kind": "laptop",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 15999,
+   "url": "https://search.zol.com.cn/s/all.php?kword=ROG%20%E5%B9%BB16%20Air%202025",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-acer-predator-5070",
+   "kind": "laptop",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 11999,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E5%AE%8F%E7%A2%81%20%E6%8E%A0%E5%A4%BA%E8%80%85%E6%93%8E%20Neo%202025",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-hp-omen11-5070ti",
+   "kind": "laptop",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 13999,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E6%83%A0%E6%99%AE%20%E6%9A%97%E5%BD%B1%E7%B2%BE%E7%81%B511",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-alienware-m16-5080",
+   "kind": "laptop",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 21999,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E6%88%B4%E5%B0%94%20Alienware%20m16%20R2",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-mechrevo-16pro-5070",
+   "kind": "laptop",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 9499,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E6%9C%BA%E6%A2%B0%E9%9D%A9%E5%91%BD%20%E8%9B%9F%E9%BE%9916%20Pro%202025",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-thunderobot-5060",
+   "kind": "laptop",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 7499,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%9B%B7%E7%A5%9E%20%E7%8C%8E%E5%88%8316%202025",
+   "is_reference": 1
+  },
+  {
+   "product_id": "lap-colorful-5060",
+   "kind": "laptop",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 6999,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E4%B8%83%E5%BD%A9%E8%99%B9%20%E9%9A%90%E6%98%9FP16%202025",
+   "is_reference": 1
   }
  ],
  "note": "型号、参数与参考价来自中关村在线（ZOL）公开页面；未匹配项保留本地整理参考值。",
  "counts": {
-  "parts": 162,
-  "laptops": 66,
-  "prices": 228
+  "parts": 201,
+  "laptops": 81,
+  "prices": 282
  },
  "source": "ZOL 中关村在线"
 }
