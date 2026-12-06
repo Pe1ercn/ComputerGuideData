@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-05 13:06:16",
+ "updated_at": "2026-12-06 13:22:21",
  "schema": 1,
- "catalog_version": 8,
+ "catalog_version": 9,
  "parts": [
   {
    "id": "case-budget-matx",
@@ -3545,10 +3545,10 @@
      "LGA1851"
     ]
    ],
+   "perf": 27000,
    "zol_id": "2110067",
    "zol_url": "https://detail.zol.com.cn/cpu/index2110067.shtml",
-   "zol_name": "Intel 酷睿 Ultra 7 265K",
-   "perf": 27000
+   "zol_name": "Intel 酷睿 Ultra 7 265K"
   },
   {
    "id": "cpu-i9-14900k",
@@ -3761,10 +3761,10 @@
      "LGA1851"
     ]
    ],
+   "perf": 30000,
    "zol_id": "2110066",
    "zol_url": "https://detail.zol.com.cn/cpu/index2110066.shtml",
-   "zol_name": "Intel 酷睿 Ultra 9 285K",
-   "perf": 30000
+   "zol_name": "Intel 酷睿 Ultra 9 285K"
   },
   {
    "id": "cpu-r9-9950x",
@@ -6586,7 +6586,7 @@
    "brand": "MSI",
    "model": "PRO B760M-A WIFI",
    "name": "微星 PRO B760M-A",
-   "price_ref": 949,
+   "price_ref": 849,
    "socket": "LGA1700",
    "chipset": "B760",
    "form_factor": "mATX",
@@ -6649,9 +6649,9 @@
      "2.5G 有线 / Wi-Fi 6E"
     ]
    ],
-   "zol_id": "2103759",
-   "zol_url": "https://detail.zol.com.cn/motherboard/index2103759.shtml",
-   "zol_name": "微星PRO B760M-A WIFI DDR4 II"
+   "zol_id": "1984971",
+   "zol_url": "https://detail.zol.com.cn/motherboard/index1984971.shtml",
+   "zol_name": "微星PRO B760M-A DDR4 II"
   },
   {
    "id": "mb-asrock-b650m-riptide",
@@ -9423,7 +9423,7 @@
    "brand": "金百达",
    "model": "DDR5 6000 32G",
    "name": "金百达 32GB DDR5 6000",
-   "price_ref": 1059,
+   "price_ref": 2199,
    "socket": null,
    "chipset": null,
    "form_factor": null,
@@ -9486,9 +9486,9 @@
      "终身保固"
     ]
    ],
-   "zol_id": "1440043",
-   "zol_url": "https://detail.zol.com.cn/memory/index1440043.shtml",
-   "zol_name": "金百达银爵 32GB（2×16GB）DDR5 6000"
+   "zol_id": "1440044",
+   "zol_url": "https://detail.zol.com.cn/memory/index1440044.shtml",
+   "zol_name": "金百达银爵 64GB（2×32GB）DDR5 6000"
   },
   {
    "id": "ram-d5-32-6400",
@@ -9566,7 +9566,7 @@
    "brand": "金百达",
    "model": "DDR5 6000 CL30",
    "name": "金百达 32GB DDR5 6000 CL30",
-   "price_ref": 1059,
+   "price_ref": 2199,
    "socket": null,
    "chipset": null,
    "form_factor": null,
@@ -9629,9 +9629,9 @@
      "终身保固"
     ]
    ],
-   "zol_id": "1440043",
-   "zol_url": "https://detail.zol.com.cn/memory/index1440043.shtml",
-   "zol_name": "金百达银爵 32GB（2×16GB）DDR5 6000"
+   "zol_id": "1440044",
+   "zol_url": "https://detail.zol.com.cn/memory/index1440044.shtml",
+   "zol_name": "金百达银爵 64GB（2×32GB）DDR5 6000"
   },
   {
    "id": "ram-d5-48-6000",
@@ -11855,7 +11855,7 @@
    "brand": "NVIDIA",
    "model": "RTX 5080",
    "name": "RTX 5080",
-   "price_ref": 0,
+   "price_ref": 5299,
    "tdp": 360,
    "recommended_psu": 0,
    "length_mm": 0,
@@ -11882,7 +11882,10 @@
      "天梯图整理（无独立报价）"
     ]
    ],
-   "desc": "50 系高端"
+   "desc": "50 系高端",
+   "zol_id": "2118117",
+   "zol_url": "https://detail.zol.com.cn/vga/index2118117.shtml",
+   "zol_name": "NVIDIA RTX 5080"
   },
   {
    "id": "tier-gpu-5070ti",
@@ -11890,7 +11893,7 @@
    "brand": "NVIDIA",
    "model": "RTX 5070 Ti",
    "name": "RTX 5070 Ti",
-   "price_ref": 0,
+   "price_ref": 6299,
    "tdp": 300,
    "recommended_psu": 0,
    "length_mm": 0,
@@ -11917,7 +11920,10 @@
      "天梯图整理（无独立报价）"
     ]
    ],
-   "desc": "50 系高端"
+   "desc": "50 系高端",
+   "zol_id": "2118118",
+   "zol_url": "https://detail.zol.com.cn/vga/index2118118.shtml",
+   "zol_name": "NVIDIA RTX 5070 Ti"
   },
   {
    "id": "tier-gpu-5070",
@@ -11925,7 +11931,7 @@
    "brand": "NVIDIA",
    "model": "RTX 5070",
    "name": "RTX 5070",
-   "price_ref": 0,
+   "price_ref": 4599,
    "tdp": 250,
    "recommended_psu": 0,
    "length_mm": 0,
@@ -11952,7 +11958,10 @@
      "天梯图整理（无独立报价）"
     ]
    ],
-   "desc": "50 系主流"
+   "desc": "50 系主流",
+   "zol_id": "2118119",
+   "zol_url": "https://detail.zol.com.cn/vga/index2118119.shtml",
+   "zol_name": "NVIDIA RTX 5070"
   },
   {
    "id": "tier-gpu-5060ti",
@@ -15952,7 +15961,7 @@
    "screen": "中关村在线收录",
    "weight_kg": 0,
    "battery_wh": 0,
-   "price_ref": 9099,
+   "price_ref": 8638,
    "tags": "ZOL,笔记本",
    "specs": [
     [
@@ -16067,10 +16076,7 @@
      "自动收录，详细配置以 ZOL 页面为准"
     ]
    ],
-   "desc": "中关村在线自动收录笔记本",
-   "zol_id": "1412659",
-   "zol_url": "https://detail.zol.com.cn/notebook/index1412659.shtml",
-   "zol_name": "ThinkBook 16+(21CY0001CD)"
+   "desc": "中关村在线自动收录笔记本"
   },
   {
    "id": "lap-rog-strix9-5090",
@@ -16836,6 +16842,98 @@
     ]
    ],
    "desc": "2025/2026 RTX 50 系游戏本"
+  },
+  {
+   "id": "zol-lap-1398668",
+   "brand": "戴尔G15",
+   "model": "戴尔G15 5520(i5 12500H/16GB/512GB/RTX3050Ti/165Hz)",
+   "name": "戴尔G15 5520(i5 12500H/16GB/512GB/RTX3050Ti/165Hz)",
+   "cpu": "参数见详情",
+   "gpu": "RTX3050Ti",
+   "ram_gb": 16,
+   "storage_gb": 512,
+   "screen": "165Hz",
+   "weight_kg": 0,
+   "battery_wh": 0,
+   "price_ref": 7599,
+   "tags": "ZOL,笔记本",
+   "specs": [
+    [
+     "数据来源",
+     "中关村在线"
+    ],
+    [
+     "商品链接",
+     "https://detail.zol.com.cn/notebook/index1398668.shtml"
+    ],
+    [
+     "显卡",
+     "RTX3050Ti"
+    ],
+    [
+     "内存",
+     "16 GB"
+    ],
+    [
+     "硬盘",
+     "512 GB"
+    ],
+    [
+     "屏幕",
+     "165Hz"
+    ],
+    [
+     "说明",
+     "自动收录，详细配置以 ZOL 页面为准"
+    ]
+   ],
+   "desc": "中关村在线自动收录笔记本",
+   "zol_id": "1398668",
+   "zol_url": "https://detail.zol.com.cn/notebook/index1398668.shtml"
+  },
+  {
+   "id": "zol-lap-1322032",
+   "brand": "联想拯救者",
+   "model": "联想拯救者 R7000 2020(R5 4600H/16GB/512GB/GTX1650)",
+   "name": "联想拯救者 R7000 2020(R5 4600H/16GB/512GB/GTX1650)",
+   "cpu": "参数见详情",
+   "gpu": "GTX1650",
+   "ram_gb": 16,
+   "storage_gb": 512,
+   "screen": "中关村在线收录",
+   "weight_kg": 0,
+   "battery_wh": 0,
+   "price_ref": 5600,
+   "tags": "ZOL,笔记本",
+   "specs": [
+    [
+     "数据来源",
+     "中关村在线"
+    ],
+    [
+     "商品链接",
+     "https://detail.zol.com.cn/notebook/index1322032.shtml"
+    ],
+    [
+     "显卡",
+     "GTX1650"
+    ],
+    [
+     "内存",
+     "16 GB"
+    ],
+    [
+     "硬盘",
+     "512 GB"
+    ],
+    [
+     "说明",
+     "自动收录，详细配置以 ZOL 页面为准"
+    ]
+   ],
+   "desc": "中关村在线自动收录笔记本",
+   "zol_id": "1322032",
+   "zol_url": "https://detail.zol.com.cn/notebook/index1322032.shtml"
   }
  ],
  "prices": [
@@ -17681,8 +17779,8 @@
    "kind": "part",
    "platform": "zol",
    "shop": "中关村在线",
-   "price": 949,
-   "url": "https://detail.zol.com.cn/motherboard/index2103759.shtml",
+   "price": 849,
+   "url": "https://detail.zol.com.cn/motherboard/index1984971.shtml",
    "is_reference": 1
   },
   {
@@ -18041,8 +18139,8 @@
    "kind": "part",
    "platform": "zol",
    "shop": "中关村在线",
-   "price": 1059,
-   "url": "https://detail.zol.com.cn/memory/index1440043.shtml",
+   "price": 2199,
+   "url": "https://detail.zol.com.cn/memory/index1440044.shtml",
    "is_reference": 1
   },
   {
@@ -18059,8 +18157,8 @@
    "kind": "part",
    "platform": "zol",
    "shop": "中关村在线",
-   "price": 1059,
-   "url": "https://detail.zol.com.cn/memory/index1440043.shtml",
+   "price": 2199,
+   "url": "https://detail.zol.com.cn/memory/index1440044.shtml",
    "is_reference": 1
   },
   {
@@ -18295,6 +18393,357 @@
    "shop": "中关村在线",
    "price": 2699,
    "url": "https://search.zol.com.cn/s/all.php?kword=%E5%B8%8C%E6%8D%B7%2016TB%20%E4%BC%81%E4%B8%9A%E7%9B%98",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-cpu-9950x3d",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%94%90%E9%BE%99%209%209950X3D",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-cpu-9800x3d",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%94%90%E9%BE%99%207%209800X3D",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-cpu-7900x",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%94%90%E9%BE%99%209%207900X",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-cpu-225",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%85%B7%E7%9D%BF%20Ultra%205%20225",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-cpu-14900ks",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%85%B7%E7%9D%BF%20i9-14900KS",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-cpu-14600k",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%85%B7%E7%9D%BF%20i5-14600K",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-cpu-12900k",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%85%B7%E7%9D%BF%20i9-12900K",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-cpu-12600k",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%85%B7%E7%9D%BF%20i5-12600K",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-cpu-13100",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%85%B7%E7%9D%BF%20i3-13100",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-5090",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%205090",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-5080",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 5299,
+   "url": "https://detail.zol.com.cn/vga/index2118117.shtml",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-5070ti",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 6299,
+   "url": "https://detail.zol.com.cn/vga/index2118118.shtml",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-5070",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 4599,
+   "url": "https://detail.zol.com.cn/vga/index2118119.shtml",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-5060ti",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%205060%20Ti",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-5060",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%205060",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-4090",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%204090",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-4080s",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%204080%20Super",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-4070tis",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%204070%20Ti%20Super",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-4070s",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%204070%20Super",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-4070",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%204070",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-4060ti",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%204060%20Ti",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-4060",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%204060",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-3090",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%203090",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-3080",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%203080",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-3070",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%203070",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-3060",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%203060",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-9070xt",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RX%209070%20XT",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-9070",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RX%209070",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-7800xt",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RX%207800%20XT",
+   "is_reference": 1
+  },
+  {
+   "product_id": "tier-gpu-7600",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=RX%207600",
+   "is_reference": 1
+  },
+  {
+   "product_id": "def-cpu",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%BB%98%E8%AE%A4%20CPU%EF%BC%88%E4%BB%85%E5%8F%82%E6%95%B0%EF%BC%89",
+   "is_reference": 1
+  },
+  {
+   "product_id": "def-mb",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%BB%98%E8%AE%A4%E4%B8%BB%E6%9D%BF%EF%BC%88%E4%BB%85%E5%8F%82%E6%95%B0%EF%BC%89",
+   "is_reference": 1
+  },
+  {
+   "product_id": "def-gpu",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%BB%98%E8%AE%A4%E6%98%BE%E5%8D%A1%EF%BC%88%E4%BB%85%E5%8F%82%E6%95%B0%EF%BC%89",
+   "is_reference": 1
+  },
+  {
+   "product_id": "def-ram",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%BB%98%E8%AE%A4%E5%86%85%E5%AD%98%EF%BC%88%E4%BB%85%E5%8F%82%E6%95%B0%EF%BC%89",
+   "is_reference": 1
+  },
+  {
+   "product_id": "def-ssd",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%BB%98%E8%AE%A4%E7%A1%AC%E7%9B%98%EF%BC%88%E4%BB%85%E5%8F%82%E6%95%B0%EF%BC%89",
+   "is_reference": 1
+  },
+  {
+   "product_id": "def-psu",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%BB%98%E8%AE%A4%E7%94%B5%E6%BA%90%EF%BC%88%E4%BB%85%E5%8F%82%E6%95%B0%EF%BC%89",
+   "is_reference": 1
+  },
+  {
+   "product_id": "def-cooler",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%BB%98%E8%AE%A4%E6%95%A3%E7%83%AD%E5%99%A8%EF%BC%88%E4%BB%85%E5%8F%82%E6%95%B0%EF%BC%89",
+   "is_reference": 1
+  },
+  {
+   "product_id": "def-case",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%BB%98%E8%AE%A4%E6%9C%BA%E7%AE%B1%EF%BC%88%E4%BB%85%E5%8F%82%E6%95%B0%EF%BC%89",
+   "is_reference": 1
+  },
+  {
+   "product_id": "def-fan",
+   "kind": "part",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 0,
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%BB%98%E8%AE%A4%E9%A3%8E%E6%89%87%EF%BC%88%E4%BB%85%E5%8F%82%E6%95%B0%EF%BC%89",
    "is_reference": 1
   },
   {
@@ -18860,7 +19309,7 @@
    "kind": "laptop",
    "platform": "zol",
    "shop": "中关村在线",
-   "price": 9099,
+   "price": 8638,
    "url": "https://detail.zol.com.cn/notebook/index2137416.shtml",
    "is_reference": 1
   },
@@ -18888,358 +19337,7 @@
    "platform": "zol",
    "shop": "中关村在线",
    "price": 4688,
-   "url": "https://detail.zol.com.cn/notebook/index1412659.shtml",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-cpu-9950x3d",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%94%90%E9%BE%99%209%209950X3D",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-cpu-9800x3d",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%94%90%E9%BE%99%207%209800X3D",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-cpu-7900x",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%94%90%E9%BE%99%209%207900X",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-cpu-225",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%85%B7%E7%9D%BF%20Ultra%205%20225",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-cpu-14900ks",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%85%B7%E7%9D%BF%20i9-14900KS",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-cpu-14600k",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%85%B7%E7%9D%BF%20i5-14600K",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-cpu-12900k",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%85%B7%E7%9D%BF%20i9-12900K",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-cpu-12600k",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%85%B7%E7%9D%BF%20i5-12600K",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-cpu-13100",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%85%B7%E7%9D%BF%20i3-13100",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-gpu-5090",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%205090",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-gpu-5080",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%205080",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-gpu-5070ti",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%205070%20Ti",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-gpu-5070",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%205070",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-gpu-5060ti",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%205060%20Ti",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-gpu-5060",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%205060",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-gpu-4090",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%204090",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-gpu-4080s",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%204080%20Super",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-gpu-4070tis",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%204070%20Ti%20Super",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-gpu-4070s",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%204070%20Super",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-gpu-4070",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%204070",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-gpu-4060ti",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%204060%20Ti",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-gpu-4060",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%204060",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-gpu-3090",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%203090",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-gpu-3080",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%203080",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-gpu-3070",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%203070",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-gpu-3060",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=RTX%203060",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-gpu-9070xt",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=RX%209070%20XT",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-gpu-9070",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=RX%209070",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-gpu-7800xt",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=RX%207800%20XT",
-   "is_reference": 1
-  },
-  {
-   "product_id": "tier-gpu-7600",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=RX%207600",
-   "is_reference": 1
-  },
-  {
-   "product_id": "def-cpu",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%BB%98%E8%AE%A4%20CPU%EF%BC%88%E4%BB%85%E5%8F%82%E6%95%B0%EF%BC%89",
-   "is_reference": 1
-  },
-  {
-   "product_id": "def-mb",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%BB%98%E8%AE%A4%E4%B8%BB%E6%9D%BF%EF%BC%88%E4%BB%85%E5%8F%82%E6%95%B0%EF%BC%89",
-   "is_reference": 1
-  },
-  {
-   "product_id": "def-gpu",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%BB%98%E8%AE%A4%E6%98%BE%E5%8D%A1%EF%BC%88%E4%BB%85%E5%8F%82%E6%95%B0%EF%BC%89",
-   "is_reference": 1
-  },
-  {
-   "product_id": "def-ram",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%BB%98%E8%AE%A4%E5%86%85%E5%AD%98%EF%BC%88%E4%BB%85%E5%8F%82%E6%95%B0%EF%BC%89",
-   "is_reference": 1
-  },
-  {
-   "product_id": "def-ssd",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%BB%98%E8%AE%A4%E7%A1%AC%E7%9B%98%EF%BC%88%E4%BB%85%E5%8F%82%E6%95%B0%EF%BC%89",
-   "is_reference": 1
-  },
-  {
-   "product_id": "def-psu",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%BB%98%E8%AE%A4%E7%94%B5%E6%BA%90%EF%BC%88%E4%BB%85%E5%8F%82%E6%95%B0%EF%BC%89",
-   "is_reference": 1
-  },
-  {
-   "product_id": "def-cooler",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%BB%98%E8%AE%A4%E6%95%A3%E7%83%AD%E5%99%A8%EF%BC%88%E4%BB%85%E5%8F%82%E6%95%B0%EF%BC%89",
-   "is_reference": 1
-  },
-  {
-   "product_id": "def-case",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%BB%98%E8%AE%A4%E6%9C%BA%E7%AE%B1%EF%BC%88%E4%BB%85%E5%8F%82%E6%95%B0%EF%BC%89",
-   "is_reference": 1
-  },
-  {
-   "product_id": "def-fan",
-   "kind": "part",
-   "platform": "zol",
-   "shop": "中关村在线",
-   "price": 0,
-   "url": "https://search.zol.com.cn/s/all.php?kword=%E9%BB%98%E8%AE%A4%E9%A3%8E%E6%89%87%EF%BC%88%E4%BB%85%E5%8F%82%E6%95%B0%EF%BC%89",
+   "url": "https://search.zol.com.cn/s/all.php?kword=ThinkBook%2016%2B%2821CY0001CD%29",
    "is_reference": 1
   },
   {
@@ -19376,13 +19474,31 @@
    "price": 6999,
    "url": "https://search.zol.com.cn/s/all.php?kword=%E4%B8%83%E5%BD%A9%E8%99%B9%20%E9%9A%90%E6%98%9FP16%202025",
    "is_reference": 1
+  },
+  {
+   "product_id": "zol-lap-1398668",
+   "kind": "laptop",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 7599,
+   "url": "https://detail.zol.com.cn/notebook/index1398668.shtml",
+   "is_reference": 1
+  },
+  {
+   "product_id": "zol-lap-1322032",
+   "kind": "laptop",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 5600,
+   "url": "https://detail.zol.com.cn/notebook/index1322032.shtml",
+   "is_reference": 1
   }
  ],
  "note": "型号、参数与参考价来自中关村在线（ZOL）公开页面；未匹配项保留本地整理参考值。",
  "counts": {
   "parts": 201,
-  "laptops": 81,
-  "prices": 282
+  "laptops": 83,
+  "prices": 284
  },
  "source": "ZOL 中关村在线"
 }
