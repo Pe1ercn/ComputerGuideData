@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-06 13:22:21",
+ "updated_at": "2026-12-08 21:00:44",
  "schema": 1,
- "catalog_version": 9,
+ "catalog_version": 10,
  "parts": [
   {
    "id": "case-budget-matx",
@@ -7005,10 +7005,7 @@
      "供电",
      "12+2 相 DrMOS"
     ]
-   ],
-   "zol_id": "1430243",
-   "zol_url": "https://detail.zol.com.cn/motherboard/index1430243.shtml",
-   "zol_name": "华硕TUF GAMING B650M-PLUS WIFI"
+   ]
   },
   {
    "id": "mb-msi-b760m-d5",
@@ -15433,7 +15430,7 @@
    "screen": "中关村在线收录",
    "weight_kg": 0,
    "battery_wh": 0,
-   "price_ref": 8588,
+   "price_ref": 8699,
    "tags": "ZOL,笔记本",
    "specs": [
     [
@@ -15466,7 +15463,7 @@
    "screen": "中关村在线收录",
    "weight_kg": 0,
    "battery_wh": 0,
-   "price_ref": 8286,
+   "price_ref": 8598,
    "tags": "ZOL,笔记本",
    "specs": [
     [
@@ -15631,7 +15628,7 @@
    "screen": "中关村在线收录",
    "weight_kg": 0,
    "battery_wh": 0,
-   "price_ref": 7999,
+   "price_ref": 7989,
    "tags": "ZOL,笔记本",
    "specs": [
     [
@@ -15895,7 +15892,7 @@
    "screen": "中关村在线收录",
    "weight_kg": 0,
    "battery_wh": 0,
-   "price_ref": 4888,
+   "price_ref": 3990,
    "tags": "ZOL,笔记本",
    "specs": [
     [
@@ -16043,10 +16040,7 @@
      "自动收录，详细配置以 ZOL 页面为准"
     ]
    ],
-   "desc": "中关村在线自动收录笔记本",
-   "zol_id": "2129143",
-   "zol_url": "https://detail.zol.com.cn/notebook/index2129143.shtml",
-   "zol_name": "机械革命星耀14 旗舰版（锐龙7 H 255/32GB/1TB/2.8K OLED）"
+   "desc": "中关村在线自动收录笔记本"
   },
   {
    "id": "zol-lap-1412659",
@@ -16889,7 +16883,8 @@
    ],
    "desc": "中关村在线自动收录笔记本",
    "zol_id": "1398668",
-   "zol_url": "https://detail.zol.com.cn/notebook/index1398668.shtml"
+   "zol_url": "https://detail.zol.com.cn/notebook/index1398668.shtml",
+   "zol_name": "戴尔G15 5520(i5 12500H/16GB/512GB/RTX3050Ti/165Hz)"
   },
   {
    "id": "zol-lap-1322032",
@@ -16933,7 +16928,40 @@
    ],
    "desc": "中关村在线自动收录笔记本",
    "zol_id": "1322032",
-   "zol_url": "https://detail.zol.com.cn/notebook/index1322032.shtml"
+   "zol_url": "https://detail.zol.com.cn/notebook/index1322032.shtml",
+   "zol_name": "联想拯救者 R7000 2020(R5 4600H/16GB/512GB/GTX1650)"
+  },
+  {
+   "id": "zol-lap-1412507",
+   "brand": "ThinkBook",
+   "model": "ThinkBook 14+(21CX0006CD)",
+   "name": "ThinkBook 14+(21CX0006CD)",
+   "cpu": "参数见详情",
+   "gpu": "",
+   "ram_gb": 0,
+   "storage_gb": 0,
+   "screen": "中关村在线收录",
+   "weight_kg": 0,
+   "battery_wh": 0,
+   "price_ref": 5199,
+   "tags": "ZOL,笔记本",
+   "specs": [
+    [
+     "数据来源",
+     "中关村在线"
+    ],
+    [
+     "商品链接",
+     "https://detail.zol.com.cn/notebook/index1412507.shtml"
+    ],
+    [
+     "说明",
+     "自动收录，详细配置以 ZOL 页面为准"
+    ]
+   ],
+   "desc": "中关村在线自动收录笔记本",
+   "zol_id": "1412507",
+   "zol_url": "https://detail.zol.com.cn/notebook/index1412507.shtml"
   }
  ],
  "prices": [
@@ -17825,7 +17853,7 @@
    "platform": "zol",
    "shop": "中关村在线",
    "price": 1300,
-   "url": "https://detail.zol.com.cn/motherboard/index1430243.shtml",
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E5%8D%8E%E7%A1%95%20TUF%20B650M-PLUS%20%E9%87%8D%E7%82%AE%E6%89%8B",
    "is_reference": 1
   },
   {
@@ -19165,7 +19193,7 @@
    "kind": "laptop",
    "platform": "zol",
    "shop": "中关村在线",
-   "price": 8588,
+   "price": 8699,
    "url": "https://detail.zol.com.cn/notebook/index2128664.shtml",
    "is_reference": 1
   },
@@ -19174,7 +19202,7 @@
    "kind": "laptop",
    "platform": "zol",
    "shop": "中关村在线",
-   "price": 8286,
+   "price": 8598,
    "url": "https://detail.zol.com.cn/notebook/index2128706.shtml",
    "is_reference": 1
   },
@@ -19219,7 +19247,7 @@
    "kind": "laptop",
    "platform": "zol",
    "shop": "中关村在线",
-   "price": 7999,
+   "price": 7989,
    "url": "https://detail.zol.com.cn/notebook/index2173891.shtml",
    "is_reference": 1
   },
@@ -19291,7 +19319,7 @@
    "kind": "laptop",
    "platform": "zol",
    "shop": "中关村在线",
-   "price": 4888,
+   "price": 3990,
    "url": "https://detail.zol.com.cn/notebook/index2005325.shtml",
    "is_reference": 1
   },
@@ -19328,7 +19356,7 @@
    "platform": "zol",
    "shop": "中关村在线",
    "price": 4999,
-   "url": "https://detail.zol.com.cn/notebook/index2129143.shtml",
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E6%9C%BA%E6%A2%B0%E9%9D%A9%E5%91%BD%E6%98%9F%E8%80%8014%20%E6%97%97%E8%88%B0%E7%89%88%EF%BC%88%E9%94%90%E9%BE%997%20H%20255/32GB/1TB/2.8K%20OLED%EF%BC%89",
    "is_reference": 1
   },
   {
@@ -19492,13 +19520,22 @@
    "price": 5600,
    "url": "https://detail.zol.com.cn/notebook/index1322032.shtml",
    "is_reference": 1
+  },
+  {
+   "product_id": "zol-lap-1412507",
+   "kind": "laptop",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 5199,
+   "url": "https://detail.zol.com.cn/notebook/index1412507.shtml",
+   "is_reference": 1
   }
  ],
  "note": "型号、参数与参考价来自中关村在线（ZOL）公开页面；未匹配项保留本地整理参考值。",
  "counts": {
   "parts": 201,
-  "laptops": 83,
-  "prices": 284
+  "laptops": 84,
+  "prices": 285
  },
  "source": "ZOL 中关村在线"
 }
