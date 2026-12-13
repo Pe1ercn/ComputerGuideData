@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-12 15:00:36",
+ "updated_at": "2026-12-13 09:10:30",
  "schema": 1,
- "catalog_version": 11,
+ "catalog_version": 12,
  "parts": [
   {
    "id": "case-budget-matx",
@@ -8778,7 +8778,7 @@
    "brand": "Kingston",
    "model": "FURY 8G DDR4",
    "name": "金士顿 8GB DDR4 3200",
-   "price_ref": 1949,
+   "price_ref": 1929,
    "socket": null,
    "chipset": null,
    "form_factor": null,
@@ -8851,7 +8851,7 @@
    "brand": "Kingston",
    "model": "FURY DDR4 16G",
    "name": "金士顿骇客 16GB DDR4 3200",
-   "price_ref": 1949,
+   "price_ref": 1929,
    "socket": null,
    "chipset": null,
    "form_factor": null,
@@ -8924,7 +8924,7 @@
    "brand": "G.SKILL",
    "model": "Ripjaws 16G 3600",
    "name": "芝奇 16GB DDR4 3600",
-   "price_ref": 1949,
+   "price_ref": 1929,
    "socket": null,
    "chipset": null,
    "form_factor": null,
@@ -8997,7 +8997,7 @@
    "brand": "金百达",
    "model": "DDR5 5600 16G",
    "name": "金百达 16GB DDR5 5600",
-   "price_ref": 1949,
+   "price_ref": 1929,
    "socket": null,
    "chipset": null,
    "form_factor": null,
@@ -9070,7 +9070,7 @@
    "brand": "金百达",
    "model": "DDR5 6000 16G",
    "name": "金百达 16GB DDR5 6000",
-   "price_ref": 1949,
+   "price_ref": 1929,
    "socket": null,
    "chipset": null,
    "form_factor": null,
@@ -16054,7 +16054,7 @@
    "screen": "中关村在线收录",
    "weight_kg": 0,
    "battery_wh": 0,
-   "price_ref": 4688,
+   "price_ref": 4588,
    "tags": "ZOL,笔记本",
    "specs": [
     [
@@ -16946,7 +16946,7 @@
    "screen": "中关村在线收录",
    "weight_kg": 0,
    "battery_wh": 0,
-   "price_ref": 5199,
+   "price_ref": 4688,
    "tags": "ZOL,笔记本",
    "specs": [
     [
@@ -17013,7 +17013,8 @@
    ],
    "desc": "中关村在线自动收录笔记本",
    "zol_id": "2127515",
-   "zol_url": "https://detail.zol.com.cn/notebook/index2127515.shtml"
+   "zol_url": "https://detail.zol.com.cn/notebook/index2127515.shtml",
+   "zol_name": "联想拯救者R9000P 2025 AI元启(Ryzen 9 8945HX/32GB/1TB/RTX5070)"
   },
   {
    "id": "zol-lap-1992944",
@@ -17051,9 +17052,51 @@
      "自动收录，详细配置以 ZOL 页面为准"
     ]
    ],
+   "desc": "中关村在线自动收录笔记本"
+  },
+  {
+   "id": "zol-lap-1974296",
+   "brand": "联想拯救者",
+   "model": "联想拯救者 Y7000P 2024(i7 14650HX/16GB/1TB/RTX4050)",
+   "name": "联想拯救者 Y7000P 2024(i7 14650HX/16GB/1TB/RTX4050)",
+   "cpu": "参数见详情",
+   "gpu": "RTX4050",
+   "ram_gb": 16,
+   "storage_gb": 1000,
+   "screen": "中关村在线收录",
+   "weight_kg": 0,
+   "battery_wh": 0,
+   "price_ref": 6399,
+   "tags": "ZOL,笔记本",
+   "specs": [
+    [
+     "数据来源",
+     "中关村在线"
+    ],
+    [
+     "商品链接",
+     "https://detail.zol.com.cn/notebook/index1974296.shtml"
+    ],
+    [
+     "显卡",
+     "RTX4050"
+    ],
+    [
+     "内存",
+     "16 GB"
+    ],
+    [
+     "硬盘",
+     "1000 GB"
+    ],
+    [
+     "说明",
+     "自动收录，详细配置以 ZOL 页面为准"
+    ]
+   ],
    "desc": "中关村在线自动收录笔记本",
-   "zol_id": "1992944",
-   "zol_url": "https://detail.zol.com.cn/notebook/index1992944.shtml"
+   "zol_id": "1974296",
+   "zol_url": "https://detail.zol.com.cn/notebook/index1974296.shtml"
   }
  ],
  "prices": [
@@ -18178,7 +18221,7 @@
    "kind": "part",
    "platform": "zol",
    "shop": "中关村在线",
-   "price": 1949,
+   "price": 1929,
    "url": "https://detail.zol.com.cn/memory/index1465798.shtml",
    "is_reference": 1
   },
@@ -18187,7 +18230,7 @@
    "kind": "part",
    "platform": "zol",
    "shop": "中关村在线",
-   "price": 1949,
+   "price": 1929,
    "url": "https://detail.zol.com.cn/memory/index1465799.shtml",
    "is_reference": 1
   },
@@ -18196,7 +18239,7 @@
    "kind": "part",
    "platform": "zol",
    "shop": "中关村在线",
-   "price": 1949,
+   "price": 1929,
    "url": "https://detail.zol.com.cn/memory/index1465799.shtml",
    "is_reference": 1
   },
@@ -18205,7 +18248,7 @@
    "kind": "part",
    "platform": "zol",
    "shop": "中关村在线",
-   "price": 1949,
+   "price": 1929,
    "url": "https://detail.zol.com.cn/memory/index1465799.shtml",
    "is_reference": 1
   },
@@ -18214,7 +18257,7 @@
    "kind": "part",
    "platform": "zol",
    "shop": "中关村在线",
-   "price": 1949,
+   "price": 1929,
    "url": "https://detail.zol.com.cn/memory/index1465799.shtml",
    "is_reference": 1
   },
@@ -19456,7 +19499,7 @@
    "kind": "laptop",
    "platform": "zol",
    "shop": "中关村在线",
-   "price": 4688,
+   "price": 4588,
    "url": "https://detail.zol.com.cn/notebook/index1412659.shtml",
    "is_reference": 1
   },
@@ -19618,7 +19661,7 @@
    "kind": "laptop",
    "platform": "zol",
    "shop": "中关村在线",
-   "price": 5199,
+   "price": 4688,
    "url": "https://detail.zol.com.cn/notebook/index1412507.shtml",
    "is_reference": 1
   },
@@ -19637,15 +19680,24 @@
    "platform": "zol",
    "shop": "中关村在线",
    "price": 3899,
-   "url": "https://detail.zol.com.cn/notebook/index1992944.shtml",
+   "url": "https://search.zol.com.cn/s/all.php?kword=%E5%8D%8E%E4%B8%BAMateBook%20D%2016%20%E9%AB%98%E8%83%BD%E7%89%88%202024%28i5%2013500H/16GB/1TB%29",
+   "is_reference": 1
+  },
+  {
+   "product_id": "zol-lap-1974296",
+   "kind": "laptop",
+   "platform": "zol",
+   "shop": "中关村在线",
+   "price": 6399,
+   "url": "https://detail.zol.com.cn/notebook/index1974296.shtml",
    "is_reference": 1
   }
  ],
  "note": "型号、参数与参考价来自中关村在线（ZOL）公开页面；未匹配项保留本地整理参考值。",
  "counts": {
   "parts": 201,
-  "laptops": 86,
-  "prices": 287
+  "laptops": 87,
+  "prices": 288
  },
  "source": "ZOL 中关村在线"
 }
